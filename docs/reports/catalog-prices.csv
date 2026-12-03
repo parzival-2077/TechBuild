@@ -1,0 +1,266 @@
+﻿source_id,name,category,price_rub,price_status,source
+5432677,Видеокарта Sapphire AMD Radeon RX 7800 XT NITRO+ [11330-01-20G],gpu,65499.0,present,provided_catalog
+5447969,Видеокарта KFA2 GeForce RTX 4070 Ti SUPER SG Black [47UZM6MD6MEK],gpu,89999.0,present,provided_catalog
+5441670,Видеокарта KFA2 GeForce RTX 4060 CORE Black [46NSL8MD9NXK],gpu,30999.0,present,provided_catalog
+5449201,Видеокарта GIGABYTE GeForce RTX 4070 SUPER WINDFORCE OC [GV-N407SWF3OC-12GD],gpu,69999.0,present,provided_catalog
+5615107,Видеокарта Palit GeForce RTX 5090 GameRock [NE75090019R5-GB2020G],gpu,264999.0,present,provided_catalog
+5421183,Видеокарта GIGABYTE GeForce RTX 4060 EAGLE OC [GV-N4060EAGLE OC-8GD],gpu,35999.0,present,provided_catalog
+5446157,Видеокарта MSI GeForce RTX 4070 SUPER VENTUS 2X OC [GeForce RTX 4070 SUPER 12G VENTUS 2X OC],gpu,69999.0,present,provided_catalog
+5613308,Видеокарта Palit GeForce RTX 5080 GamingPro [NE75080019T2-GB2031A],gpu,124999.0,present,provided_catalog
+5453277,Видеокарта Palit GeForce RTX 4060 Infinity 2 [NE64060019P1-1070L],gpu,31999.0,present,provided_catalog
+5421214,Видеокарта Palit GeForce RTX 4060 Dual [NE64060019P1-1070D],gpu,32999.0,present,provided_catalog
+5611333,Видеокарта Palit GeForce RTX 5080 GameRock [NE75080019T2-GB2030G],gpu,154999.0,present,provided_catalog
+5616717,Видеокарта Palit GeForce RTX 5070 Ti GamingPro [NE7507T019T2-GB2031A],gpu,96999.0,present,provided_catalog
+4753435,Видеокарта Palit GeForce RTX 3060 Dual (LHR) [NE63060019K9-190AD],gpu,29999.0,present,provided_catalog
+5616301,Видеокарта MSI GeForce RTX 5070 Ti GAMING TRIO OC PLUS [RTX 5070 Ti 16G GAMING TRIO OC PLUS],gpu,119999.0,present,provided_catalog
+5423685,Видеокарта MSI GeForce RTX 4060 Ti VENTUS 2X BLACK OC [GeForce RTX 4060 Ti VENTUS 2X BLACK 16G OC],gpu,49999.0,present,provided_catalog
+5458147,Видеокарта KFA2 GeForce RTX 4070 SUPER CORE Black [47SOM7MDABCK],gpu,63999.0,present,provided_catalog
+5421168,Видеокарта MSI GeForce RTX 4060 VENTUS 2X BLACK OC [GeForce RTX 4060 VENTUS 2X],gpu,33999.0,present,provided_catalog
+5411962,Видеокарта Palit GeForce RTX 4060 Ti Dual [NE6406T019P1-1060D],gpu,40999.0,present,provided_catalog
+5438380,Видеокарта MSI GeForce RTX 4060 VENTUS 2X WHITE OC [GeForce RTX 4060 VENTUS 2X WHITE 8G OC],gpu,32990.0,present,coursework_price
+5615106,Видеокарта Palit GeForce RTX 5090 GameRock OC [NE75090S19R5-GB2020G],gpu,264999.0,present,provided_catalog
+5412485,Материнская плата MSI B650 GAMING PLUS WIFI,motherboard,16399.0,present,provided_catalog
+1679842,Материнская плата MSI MPG B550 GAMING PLUS,motherboard,10199.0,present,provided_catalog
+5412494,Материнская плата MSI B760 GAMING PLUS WIFI,motherboard,13299.0,present,provided_catalog
+5428840,Видеокарта MSI GeForce RTX 4070 VENTUS 3X E OC [GeForce RTX 4070 VENTUS 3X E 12G OC],gpu,69999.0,present,provided_catalog
+5432676,Видеокарта Sapphire AMD Radeon RX 7800 XT PULSE [11330-02-20G],gpu,53999.0,present,provided_catalog
+5438259,Видеокарта GIGABYTE GeForce RTX 4060 Ti WINDFORCE OC [GV-N406TWF2OC-16GD],gpu,49999.0,present,provided_catalog
+5453278,Видеокарта Palit GeForce RTX 4060 Infinity 2 OC [NE64060S19P1-1070L],gpu,31999.0,present,provided_catalog
+5444081,Видеокарта Palit GeForce RTX 4080 SUPER GamingPro [NED408S019T2-1032A],gpu,119999.0,present,provided_catalog
+5449203,Видеокарта GIGABYTE GeForce RTX 4070 SUPER GAMING OC [GV-N407SGAMING OC-12GD],gpu,74999.0,present,provided_catalog
+5004473,Видеокарта KFA2 GeForce RTX 3050 X Black [35NSL8MD6YEK],gpu,21499.0,present,provided_catalog
+5606972,Видеокарта GIGABYTE GeForce RTX 4090 D WINDFORCE [GV-N409DWF3-24GD],gpu,239999.0,present,provided_catalog
+5610747,Видеокарта MSI GeForce RTX 3050 VENTUS 2X E OC [RTX 3050 VENTUS 2X E 6G OC],gpu,19990.0,present,coursework_price
+5421211,Видеокарта Palit GeForce RTX 4060 Dual OC V1 [NE64060T19P1-1070D],gpu,30990.0,present,coursework_price
+5446754,Видеокарта MSI GeForce RTX 4070 Ti SUPER GAMING X SLIM [RTX 4070 Ti SUPER 16G GAMING X SLIM],gpu,94990.0,present,coursework_price
+5609094,Видеокарта Palit GeForce RTX 4060 Ti Dual V1 [NE6406T019P1-1048D],gpu,42990.0,present,coursework_price
+5617120,Видеокарта MSI GeForce RTX 5080 VENTUS 3X WHITE OC [RTX 5080 16G VENTUS 3X OC WHITE],gpu,149990.0,present,coursework_price
+5478230,Видеокарта Palit GeForce RTX 4060 Ti White [NE6406T019P1-1048L],gpu,44990.0,present,coursework_price
+5404475,Видеокарта KFA2 GeForce RTX 3050 X White [35NSL8MD5WEK],gpu,21990.0,present,coursework_price
+5613389,Видеокарта GIGABYTE GeForce RTX 5070 Ti GAMING OC [GV-N507TGAMING OC-16GD],gpu,109999.0,present,provided_catalog
+5428212,Видеокарта KFA2 GeForce RTX 4060 X Black [46NSL8MD8MEK],gpu,32999.0,present,provided_catalog
+5613399,Видеокарта GIGABYTE GeForce RTX 5070 WINDFORCE OC SFF [GV-N5070WF3OC-12GD],gpu,71999.0,present,provided_catalog
+5496274,Видеокарта ASUS GeForce RTX 4060 DUAL EVO OC [DUAL-RTX4060-O8G-EVO],gpu,34999.0,present,provided_catalog
+4758926,Видеокарта MSI GeForce RTX 3060 VENTUS 2X OC (LHR) [RTX 3060 VENTUS 2X 12G OC],gpu,31999.0,present,provided_catalog
+5421187,Видеокарта GIGABYTE GeForce RTX 4060 GAMING OC [GV-N4060GAMING OC-8GD],gpu,35999.0,present,provided_catalog
+5414640,Видеокарта MSI GeForce RTX 4060 Ti GAMING X [GeForce RTX 4060 Ti GAMING X 8G],gpu,45499.0,present,provided_catalog
+5428793,Видеокарта MSI GeForce GTX 1650 D6 VENTUS XS OCV3 [GeForce GTX 1650 D6 VENTUS XS OCV3],gpu,17999.0,present,provided_catalog
+5612409,Видеокарта MSI GeForce RTX 5080 VANGUARD SOC [RTX 5080 16G VANGUARD SOC],gpu,174999.0,present,provided_catalog
+5609721,Видеокарта KFA2 GeForce RTX 3050 X Black [35NRLDHP9ODK],gpu,17999.0,present,provided_catalog
+5432705,Видеокарта KFA2 GeForce RTX 4060 X White [46NSL8MD8NWK],gpu,33999.0,present,provided_catalog
+5612408,Видеокарта MSI GeForce RTX 5080 GAMING TRIO OC [RTX 5080 16G GAMING TRIO OC],gpu,174999.0,present,provided_catalog
+5444063,Видеокарта Palit GeForce RTX 4070 SUPER Dual OC [NED407SS19K9-1043D],gpu,64999.0,present,provided_catalog
+5612392,Видеокарта GIGABYTE AMD Radeon 9070 XT GAMING OC [GV-R9070XTGAMING OC-16GD],gpu,91999.0,present,provided_catalog
+5460386,Видеокарта GIGABYTE GeForce RTX 3060 WINDFORCE OC (rev. 2.0) [GV-N3060WF2OC-12GD 2.0],gpu,30999.0,present,provided_catalog
+5421182,Видеокарта GIGABYTE GeForce RTX 4060 WINDFORCE OC [GV-N4060WF2OC-8GD],gpu,32999.0,present,provided_catalog
+5454909,Видеокарта MSI GeForce RTX 4070 SUPER GAMING X SLIM [GeForce RTX 4070 SUPER 12G GAMING X SLIM],gpu,76999.0,present,provided_catalog
+4867261,Видеокарта Sapphire AMD Radeon RX 6600 PULSE [11310-01-20G],gpu,24999.0,present,provided_catalog
+5414648,Видеокарта MSI GeForce RTX 4060 Ti VENTUS 2X BLACK OC [GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC],gpu,40999.0,present,provided_catalog
+5613391,Видеокарта GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF [GV-N507TWF3OC-16GD],gpu,99999.0,present,provided_catalog
+4811166,Видеокарта GIGABYTE GeForce RTX 3060 GAMING OC (LHR) [GV-N3060GAMING OC-12GD Rev2.0],gpu,34999.0,present,provided_catalog
+5612410,Видеокарта MSI GeForce RTX 5080 VENTUS 3X OC PLUS [RTX 5080 16G VENTUS 3X OC PLUS],gpu,144999.0,present,provided_catalog
+5433103,Видеокарта Sapphire AMD Radeon RX 7800 XT PURE OC [11330-03],gpu,59999.0,present,provided_catalog
+5494545,Видеокарта Palit GeForce RTX 4070 Ti SUPER INFINITY 3 OC [NED47TSS19T2-1043S],gpu,84999.0,present,provided_catalog
+5616295,Видеокарта MSI GeForce RTX 5070 Ti VENTUS 3X OC [RTX 5070 Ti 16G VENTUS 3X OC],gpu,104999.0,present,provided_catalog
+5458161,Видеокарта KFA2 GeForce RTX 4070 Ti SUPER X 3 FAN Black [47UZM6MD7JDK],gpu,86999.0,present,provided_catalog
+5621537,Видеокарта MSI GeForce RTX 5070 Ti SHADOW 3X OC [RTX 5070 Ti 16G SHADOW 3X OC],gpu,96999.0,present,provided_catalog
+5482801,Видеокарта GIGABYTE GeForce RTX 4070 Ti SUPER WINDFORCE MAX OC [GV-N407TSWF3MAX OC-16GD],gpu,94999.0,present,provided_catalog
+5616299,Видеокарта MSI GeForce RTX 5070 Ti VANGUARD SOC LAUNCH EDITION [RTX 5070 Ti 16G VANGUARD SOC LAUNCH EDITION],gpu,128999.0,present,provided_catalog
+5617115,Видеокарта MSI GeForce RTX 5070 Ti VANGUARD SOC [RTX 5070 Ti 16G VANGUARD SOC],gpu,125999.0,present,provided_catalog
+5617114,Видеокарта MSI GeForce RTX 5070 VENTUS 3X OC [RTX 5070 12G VENTUS 3X OC],gpu,76999.0,present,provided_catalog
+5616705,Видеокарта Palit GeForce RTX 5070 Ti GameRock [NE7507T019T2-GB2030G],gpu,109999.0,present,provided_catalog
+5612874,Видеокарта KFA2 GeForce RTX 5080 CORE OC 3FAN RGB Black [58NZN6MDBBOK],gpu,139999.0,present,provided_catalog
+5447635,Видеокарта Sapphire AMD Radeon RX 7600 XT PULSE GAMING OC [11339-04-20G],gpu,33999.0,present,provided_catalog
+5447938,Видеокарта ASUS GeForce RTX 4070 SUPER TUF Gaming OC Edition [TUF-RTX4070S-O12G-GAMING],gpu,79999.0,present,provided_catalog
+5612413,Видеокарта MSI GeForce RTX 5080 GAMING TRIO OC WHITE [RTX 5080 16G GAMING TRIO OC WHITE],gpu,174999.0,present,provided_catalog
+5447560,Видеокарта GIGABYTE GeForce RTX 4080 SUPER WINDFORCE V2 [GV-N408SWF3V2-16GD],gpu,129999.0,present,provided_catalog
+4866716,Видеокарта PowerColor AMD Radeon RX 6600 Fighter [AXRX 6600 8GBD6-3DH],gpu,22999.0,present,provided_catalog
+5073885,Видеокарта MSI GeForce RTX 4090 GAMING X TRIO [RTX 4090 GAMING X TRIO 24G],gpu,259999.0,present,provided_catalog
+5423692,Видеокарта Sapphire AMD Radeon RX 7600 PULSE GAMING OC [11324-01-20G],gpu,26999.0,present,provided_catalog
+5423683,Видеокарта MSI GeForce RTX 4060 VENTUS 3X OC [GeForce RTX 4060 VENTUS 3X 8G OC],gpu,36999.0,present,provided_catalog
+5483310,Видеокарта Palit GeForce RTX 4070 Dual OC [NE64070S19K9-1048D],gpu,56999.0,present,provided_catalog
+5428799,Видеокарта MSI GeForce RTX 3050 VENTUS 2X XS OC [RTX 3050 VENTUS 2X XS 8G OC],gpu,23499.0,present,provided_catalog
+5444028,Видеокарта MSI GeForce RTX 4080 SUPER GAMING X SLIM [912-V511-231],gpu,144999.0,present,provided_catalog
+5438280,Видеокарта Sapphire AMD Radeon RX 7900 XTX NITRO+ Vapor-X [11322-01],gpu,119999.0,present,provided_catalog
+5480293,Видеокарта MSI Geforce RTX 3050 VENTUS 2X XS WHITE OC [RTX 3050 VENTUS 2X XS WHITE 8G OC],gpu,22999.0,present,provided_catalog
+5438246,Видеокарта Palit GeForce RTX 4060 Ti JetStream [NE6406T019T1-1061J],gpu,49999.0,present,provided_catalog
+9064299,Видеокарта GIGABYTE GeForce RTX 4070 SUPER EAGLE OC [GV-N407SEAGLE OC-12GD],gpu,71999.0,present,provided_catalog
+5429430,Видеокарта INNO3D GeForce RTX 4060 TWIN X2 [N40602-08D6-173051N],gpu,32999.0,present,provided_catalog
+5617108,Видеокарта MSI GeForce RTX 5070 GAMING TRIO OC [RTX 5070 12G GAMING TRIO OC],gpu,79999.0,present,provided_catalog
+5431980,Видеокарта PowerColor AMD Radeon RX 7800 XT Hellhound [RX7800XT 16G-L/OC],gpu,61999.0,present,provided_catalog
+5612289,Видеокарта ASUS GeForce RTX 4090 TUF Gaming OG OC Edition [TUF-RTX4090-O24G-OG-GAMING],gpu,269999.0,present,provided_catalog
+5447550,Видеокарта GIGABYTE GeForce RTX 4080 SUPER GAMING OC [GV-N408SGAMING OC-16GD],gpu,144999.0,present,provided_catalog
+5613312,Видеокарта MSI GeForce RTX 5080 VENTUS 3X OC [RTX 5080 16G VENTUS 3X OC],gpu,139999.0,present,provided_catalog
+5606596,Видеокарта KFA2 GeForce RTX 4070 Ti SUPER Grand Edition 3FAN RGB Black OC [47UZM5MDAK3K],gpu,84999.0,present,provided_catalog
+5076026,Видеокарта Palit GeForce RTX 4090 GameRock [NED4090019SB-1020G],gpu,209999.0,present,provided_catalog
+5616725,Видеокарта Palit GeForce RTX 5070 GamingPro [NE75070019K9-GB2050A],gpu,70999.0,present,provided_catalog
+4768177,Видеокарта KFA2 GeForce RTX 3060 X Black (LHR) [36NOL7MD2NEK],gpu,27999.0,present,provided_catalog
+5483311,Видеокарта Palit GeForce RTX 4070 Dual [NE64070019K9-1048D],gpu,54999.0,present,provided_catalog
+5613392,Видеокарта GIGABYTE GeForce RTX 5070 Ti AERO OC [GV-N507TAERO OC-16GD],gpu,114999.0,present,provided_catalog
+5483266,Видеокарта Palit GeForce RTX 4070 White OC [NE64070S19K9-1048L],gpu,56999.0,present,provided_catalog
+5054481,Процессор Intel Core i3-12100 OEM,cpu,9499.0,present,provided_catalog
+9956761,Процессор Intel Core i5-13400F OEM,cpu,11399.0,present,provided_catalog
+5054485,Процессор Intel Core i7-12700K OEM,cpu,24990.0,present,coursework_price
+5613051,Процессор AMD Ryzen 5 7400F OEM,cpu,12990.0,present,coursework_price
+5441942,Процессор AMD Ryzen 9 7950X3D OEM,cpu,64990.0,present,coursework_price
+5444377,Процессор AMD Ryzen 5 5500GT OEM,cpu,9990.0,present,coursework_price
+5495555,Процессор AMD Ryzen 5 7600X3D BOX,cpu,34990.0,present,coursework_price
+5054484,Процессор Intel Core i7-12700 OEM,cpu,22999.0,present,provided_catalog
+5054112,Процессор Intel Core i9-12900KF OEM,cpu,30799.0,present,provided_catalog
+5076233,Процессор Intel Core i7-13700K OEM,cpu,33499.0,present,provided_catalog
+5057919,Процессор Intel Core i5-12400 OEM,cpu,12299.0,present,provided_catalog
+5026134,Процессор AMD Ryzen 5 5500 OEM,cpu,7990.0,present,coursework_price
+5054229,Процессор Intel Core i5-12600K OEM,cpu,18990.0,present,coursework_price
+5053942,Процессор Intel Core i3-12100 BOX,cpu,10990.0,present,coursework_price
+5485533,Процессор AMD Ryzen 7 9700X BOX,cpu,35999.0,present,provided_catalog
+5074819,Процессор AMD Ryzen 5 7600X OEM,cpu,16799.0,present,provided_catalog
+5026130,Процессор AMD Ryzen 5 5600 OEM,cpu,8099.0,present,provided_catalog
+5436620,Процессор Intel Core i7-14700K OEM,cpu,41990.0,present,coursework_price
+5456428,Процессор AMD Ryzen 7 8700F OEM,cpu,20990.0,present,coursework_price
+5436613,Процессор Intel Core i5-14600K OEM,cpu,28990.0,present,coursework_price
+5076260,Процессор Intel Core i9-13900K OEM,cpu,39799.0,present,provided_catalog
+5413689,Процессор AMD Ryzen 7 7700 OEM,cpu,19599.0,present,provided_catalog
+5436614,Процессор Intel Core i5-14600KF OEM,cpu,18799.0,present,provided_catalog
+5062782,Процессор Intel Pentium Gold G6405 OEM,cpu,6399.0,present,provided_catalog
+5448239,Процессор Intel Core i5-14400F OEM,cpu,12899.0,present,provided_catalog
+5603505,Процессор AMD Ryzen 5 PRO 4655G OEM,cpu,9299.0,present,provided_catalog
+5444656,Процессор AMD Ryzen 5 8600G OEM,cpu,16699.0,present,provided_catalog
+5444973,Процессор Intel Core i7-14700F OEM,cpu,31799.0,present,provided_catalog
+5436633,Процессор Intel Core i9-14900KF OEM,cpu,43799.0,present,provided_catalog
+5601970,Процессор Intel Core Ultra 9 285K OEM,cpu,62499.0,present,provided_catalog
+5099054,Процессор Intel Core i5-13500 OEM,cpu,21899.0,present,provided_catalog
+5054464,Процессор Intel Core i5-10400 OEM,cpu,11599.0,present,provided_catalog
+5444093,Процессор Intel Core i5-14400F OEM,cpu,12899.0,present,provided_catalog
+5054840,Процессор Intel Core i5-10400F OEM,cpu,7899.0,present,provided_catalog
+5062794,Процессор Intel Core i3-10105 OEM,cpu,8799.0,present,provided_catalog
+5449096,Процессор AMD Ryzen 7 5700X3D BOX,cpu,24990.0,present,coursework_price
+5062802,Процессор Intel Core i5-11600KF OEM,cpu,13990.0,present,coursework_price
+5495550,Процессор AMD Ryzen 5 7600X3D OEM,cpu,32990.0,present,coursework_price
+5057562,Процессор Intel Core i3-12100F OEM,cpu,7990.0,present,coursework_price
+5436628,Процессор Intel Core i9-14900K OEM,cpu,55990.0,present,coursework_price
+5076227,Процессор Intel Core i5-13600KF OEM,cpu,18899.0,present,provided_catalog
+5099598,Процессор Intel Core i3-13100 OEM,cpu,10299.0,present,provided_catalog
+1372660,Процессор AMD Ryzen 5 3400G OEM,cpu,6699.0,present,provided_catalog
+5431246,Процессор AMD Ryzen 5 7500F OEM,cpu,13799.0,present,provided_catalog
+5056102,Процессор Intel Core i5-12400F OEM,cpu,9899.0,present,provided_catalog
+5465343,Процессор AMD Ryzen 9 9950X OEM,cpu,59299.0,present,provided_catalog
+5076186,Процессор Intel Core i5-13600K OEM,cpu,23299.0,present,provided_catalog
+5054483,Процессор Intel Core i5-12400F OEM,cpu,9699.0,present,provided_catalog
+5026124,Процессор AMD Ryzen 7 5700X OEM,cpu,11799.0,present,provided_catalog
+5444959,Процессор Intel Core i5-14400 OEM,cpu,18990.0,present,coursework_price
+5436612,Процессор Intel Core i5-14600K BOX,cpu,31990.0,present,coursework_price
+5099223,Процессор Intel Core i7-13700F OEM,cpu,29990.0,present,coursework_price
+5413686,Процессор AMD Ryzen 5 7600 OEM,cpu,17990.0,present,coursework_price
+5055860,Процессор Intel Core i7-12700F OEM,cpu,21990.0,present,coursework_price
+5447553,Процессор AMD Ryzen 5 8500G OEM,cpu,13990.0,present,coursework_price
+5026143,Процессор AMD Ryzen 5 4500 OEM,cpu,5990.0,present,coursework_price
+5076248,Процессор Intel Core i7-13700KF OEM,cpu,31990.0,present,coursework_price
+5444952,Процессор Intel Core i7-14700 OEM,cpu,36990.0,present,coursework_price
+5401166,Процессор Intel Core i5-13400F OEM,cpu,15990.0,present,coursework_price
+5054221,Процессор AMD Ryzen 5 5600G OEM,cpu,12299.0,present,provided_catalog
+5062790,Процессор Intel Core i3-10100 OEM,cpu,6990.0,present,coursework_price
+5054490,Процессор AMD Ryzen 9 5900X OEM,cpu,23990.0,present,coursework_price
+5436622,Процессор Intel Core i7-14700KF OEM,cpu,31799.0,present,provided_catalog
+5444274,Процессор AMD Ryzen 7 7800X3D OEM,cpu,40499.0,present,provided_catalog
+5465348,Процессор AMD Ryzen 9 9900X OEM,cpu,42799.0,present,provided_catalog
+5603456,Процессор AMD Ryzen 7 9800X3D BOX,cpu,54990.0,present,coursework_price
+5431247,Процессор AMD Ryzen 5 7500F BOX,cpu,15990.0,present,coursework_price
+5057990,Процессор Intel Core i7-12700KF OEM,cpu,20699.0,present,provided_catalog
+5054105,Процессор Intel Core i5-12600KF OEM,cpu,16990.0,present,coursework_price
+5054471,Процессор Intel Core i5-11400F OEM,cpu,9990.0,present,coursework_price
+5054065,Процессор AMD Ryzen 7 5800X OEM,cpu,17990.0,present,coursework_price
+5074829,Процессор AMD Ryzen 7 7700X OEM,cpu,25990.0,present,coursework_price
+5073619,Процессор AMD Ryzen 3 3200G OEM,cpu,5990.0,present,coursework_price
+5601980,Процессор Intel Core Ultra 7 265K OEM,cpu,38990.0,present,coursework_price
+5054480,Процессор Intel Pentium Gold G7400 OEM,cpu,5990.0,present,coursework_price
+5413691,Процессор AMD Ryzen 9 7900 BOX,cpu,33990.0,present,coursework_price
+5054489,Процессор AMD Ryzen 5 3600 OEM,cpu,7990.0,present,coursework_price
+5456434,Процессор AMD Ryzen 5 8400F OEM,cpu,9899.0,present,provided_catalog
+5465350,Процессор AMD Ryzen 7 9700X OEM,cpu,28799.0,present,provided_catalog
+9956747,Процессор Intel Core i5-13400 OEM,cpu,17990.0,present,coursework_price
+5062822,Процессор AMD Ryzen 5 5600X OEM,cpu,9499.0,present,provided_catalog
+5465353,Процессор AMD Ryzen 5 9600X OEM,cpu,24990.0,present,coursework_price
+5444376,Процессор AMD Ryzen 5 5600GT OEM,cpu,11990.0,present,coursework_price
+5063032,Процессор AMD Ryzen 9 5950X OEM,cpu,34990.0,present,coursework_price
+5057634,Процессор AMD Ryzen 7 5800X BOX,cpu,19990.0,present,coursework_price
+5603455,Процессор AMD Ryzen 7 9800X3D OEM,cpu,55799.0,present,provided_catalog
+5601982,Процессор Intel Core Ultra 7 265KF OEM,cpu,35990.0,present,coursework_price
+5054487,Процессор Intel Core i9-12900K OEM,cpu,31990.0,present,coursework_price
+5612513,Процессор AMD Ryzen 9 9950X3D OEM,cpu,80499.0,present,provided_catalog
+5062741,Процессор Intel Core i5-11400 OEM,cpu,11990.0,present,coursework_price
+5444946,Процессор Intel Core i3-14100 OEM,cpu,12990.0,present,coursework_price
+5074938,Процессор AMD Ryzen 9 7950X OEM,cpu,49990.0,present,coursework_price
+5444300,Процессор AMD Ryzen 7 5700X3D OEM,cpu,23699.0,present,provided_catalog
+5440636,Процессор AMD Ryzen 5 5600G BOX,cpu,13990.0,present,coursework_price
+5074935,Процессор AMD Ryzen 9 7900X OEM,cpu,35990.0,present,coursework_price
+5024068,Процессор AMD Ryzen 7 5800X3D OEM,cpu,32990.0,present,coursework_price
+5075341,Процессор AMD Ryzen 7 5700G OEM,cpu,17990.0,present,coursework_price
+5444651,Процессор AMD Ryzen 7 8700G OEM,cpu,28990.0,present,coursework_price
+5065686,Процессор AMD Ryzen 7 3700X OEM,cpu,13990.0,present,coursework_price
+5449023,Процессор Intel Core i9-14900KS OEM,cpu,75299.0,present,provided_catalog
+5053494,Оперативная память Kingston FURY Beast Black [KF432C16BBK2/16] 16 ГБ,ram,3399.0,present,provided_catalog
+4847440,Оперативная память ADATA XPG GAMMIX D20 [AX4U32008G16A-DCBK20] 16 ГБ,ram,3099.0,present,provided_catalog
+4846986,Оперативная память ADATA XPG SPECTRIX D50 RGB [AX4U360016G18I-DW50] 32 ГБ,ram,6899.0,present,provided_catalog
+5072382,Оперативная память Kingston FURY Beast Black [KF432C16BB1K2/32] 32 ГБ,ram,6399.0,present,provided_catalog
+5422784,Оперативная память ADATA XPG GAMMIX D35 [AX4U320016G16A-DTBKD35] 32 ГБ,ram,5399.0,present,provided_catalog
+4847401,Оперативная память ADATA XPG GAMMIX D20 [AX4U320032G16A-DCBK20] 64 ГБ,ram,10499.0,present,provided_catalog
+4847395,Оперативная память ADATA XPG GAMMIX D20 [AX4U360016G18I-DCBK20] 32 ГБ,ram,6199.0,present,provided_catalog
+9127985,Оперативная память ARDOR GAMING Reaper [DGSB432GB3200C18DC] 32 ГБ,ram,6490.0,present,coursework_price
+4847436,Оперативная память ADATA XPG GAMMIX D20 [AX4U320016G16A-DCBK20] 32 ГБ,ram,5799.0,present,provided_catalog
+5422757,Оперативная память ADATA XPG GAMMIX D35 [AX4U32008G16A-DTWHD35] 16 ГБ,ram,3099.0,present,provided_catalog
+5035383,Оперативная память G.Skill Aegis [F4-3200C16D-32GIS] 32 ГБ,ram,5499.0,present,provided_catalog
+5095787,Оперативная память Apacer TEX [AH4U16G32C28YTBAA-1] 16 ГБ,ram,2199.0,present,provided_catalog
+5053541,Оперативная память Kingston FURY Beast Black [KF432C16BBK2/32] 32 ГБ,ram,6899.0,present,provided_catalog
+5422778,Оперативная память ADATA XPG SPECTRIX D35G RGB [AX4U32008G16A-DTBKD35G] 16 ГБ,ram,3599.0,present,provided_catalog
+5447892,Оперативная память Kingston FURY Renegade [KF436C16RB12K2/32] 32 ГБ,ram,7799.0,present,provided_catalog
+4765627,Оперативная память Apacer [EL.08G21.GSH] 8 ГБ,ram,1150.0,present,provided_catalog
+5053566,Оперативная память Kingston FURY Beast Black [KF432C16BBK2/64] 64 ГБ,ram,11399.0,present,provided_catalog
+5422785,Оперативная память ADATA XPG GAMMIX D35 [AX4U320016G16A-DTWHD35] 32 ГБ,ram,5399.0,present,provided_catalog
+5433310,Оперативная память ADATA XPG GAMMIX D35 [AX4U360016G18I-DTBKD35] 32 ГБ,ram,5799.0,present,provided_catalog
+5035139,Оперативная память G.Skill Aegis [F4-3200C16D-16GIS] 16 ГБ,ram,2799.0,present,provided_catalog
+5052347,500 ГБ M.2 NVMe накопитель Samsung 980 [MZ-V8V500BW],storage,5399.0,present,provided_catalog
+5412016,2000 ГБ M.2 NVMe накопитель Samsung 990 PRO [MZ-V9P2T0BW],storage,17599.0,present,provided_catalog
+5041698,1000 ГБ M.2 NVMe накопитель Samsung 980 [MZ-V8V1T0BW],storage,8599.0,present,provided_catalog
+1337437,1000 ГБ M.2 NVMe накопитель ADATA XPG GAMMIX S11 Pro [AGAMMIXS11P-1TT-C],storage,6199.0,present,provided_catalog
+9942157,1000 ГБ M.2 NVMe накопитель Samsung 990 PRO [MZ-V9P1T0BW],storage,11499.0,present,provided_catalog
+5422677,1 ТБ Жесткий диск WD Purple [WD11PURZ],storage,5499.0,present,provided_catalog
+5422517,4 ТБ Жесткий диск WD Blue [WD40EZAX],storage,8799.0,present,provided_catalog
+5053776,18 ТБ Жесткий диск Toshiba MG09 [MG09ACA18TE],storage,31799.0,present,provided_catalog
+5434321,6 ТБ Жесткий диск WD Red Plus [WD60EFPX],storage,16999.0,present,provided_catalog
+5091003,10 ТБ Жесткий диск Seagate Exos 7E10 [ST10000NM017B],storage,25499.0,present,provided_catalog
+5054910,8 ТБ Жесткий диск Seagate Exos 7E10 [ST8000NM017B],storage,14799.0,present,provided_catalog
+5045755,2 ТБ Жесткий диск Seagate BarraCuda [ST2000DM008],storage,6099.0,present,provided_catalog
+5082785,10 ТБ Жесткий диск Seagate Exos X18 [ST10000NM018G],storage,22799.0,present,provided_catalog
+5045764,4 ТБ Жесткий диск Seagate SkyHawk [ST4000VX013],storage,8999.0,present,provided_catalog
+5419517,2 ТБ Жесткий диск Seagate SkyHawk [ST2000VX017],storage,6299.0,present,provided_catalog
+5048547,16 ТБ Жесткий диск Seagate Exos X16 [ST16000NM001G],storage,28999.0,present,provided_catalog
+5057995,16 ТБ Жесткий диск Seagate Exos X18 [ST16000NM000J],storage,28499.0,present,provided_catalog
+5413150,8 ТБ Жесткий диск Seagate SkyHawk [ST8000VX010],storage,16299.0,present,provided_catalog
+5421205,6 ТБ Жесткий диск WD Purple Surveillance [WD64PURZ],storage,13499.0,present,provided_catalog
+5604491,8 ТБ Жесткий диск WD Purple Surveillance [WD85PURU],storage,17599.0,present,provided_catalog
+5045753,1 ТБ Жесткий диск WD Blue [WD10EZEX],storage,5499.0,present,provided_catalog
+5434319,4 ТБ Жесткий диск WD Red Plus [WD40EFPX],storage,10999.0,present,provided_catalog
+5436305,6 ТБ Жесткий диск Seagate SkyHawk [ST6000VX009],storage,13299.0,present,provided_catalog
+5083831,Корпус ARDOR GAMING Rare M2 ARGB  черный,case,5799.0,present,provided_catalog
+5432001,Корпус MONTECH KING 95 PRO  белый,case,16599.0,present,provided_catalog
+5408771,Корпус LIAN LI LANCOOL III [G99.LAN3X.10R] черный,case,15499.0,present,provided_catalog
+5437180,Корпус ARDOR GAMING Rare M6  черный,case,6499.0,present,provided_catalog
+5055357,Корпус ZALMAN N4 Rev.1  черный,case,4699.0,present,provided_catalog
+5083816,Корпус ARDOR GAMING Rare Minicase MS1  черный,case,5099.0,present,provided_catalog
+5431045,Корпус Cougar MX600 RGB [3857C90.0017] черный,case,10199.0,present,provided_catalog
+5432000,Корпус MONTECH KING 95 PRO  черный,case,16599.0,present,provided_catalog
+techbuild-extra-pn650d,DeepCool PN650D 650W,psu,6990.0,present,coursework_price
+techbuild-extra-pn750m,DeepCool PN750M 750W,psu,9990.0,present,coursework_price
+techbuild-extra-ak400,DeepCool AK400,cooler,2990.0,present,coursework_price
+techbuild-extra-ag400,DeepCool AG400,cooler,2190.0,present,coursework_price
+techbuild-extra-pk550d,DeepCool PK550D 550W,psu,4490.0,present,coursework_price
+techbuild-extra-pk750d,DeepCool PK750D 750W,psu,5990.0,present,coursework_price
+techbuild-extra-ak500,DeepCool AK500,cooler,4990.0,present,coursework_price
+techbuild-extra-ak620,DeepCool AK620,cooler,6990.0,present,coursework_price
+techbuild-extra-b450-tomahawk-max-ii,MSI B450 TOMAHAWK MAX II,motherboard,10990.0,present,coursework_price
+techbuild-extra-b560m-pro-vdh-wifi,MSI B560M PRO-VDH WIFI,motherboard,11990.0,present,coursework_price
+techbuild-extra-pro-z890-p-wifi,MSI PRO Z890-P WIFI,motherboard,27990.0,present,coursework_price
+techbuild-extra-kingston-kf556c40bbk2-32,Kingston FURY Beast DDR5 32 ГБ (2×16) 5600 [KF556C40BBK2-32],ram,11990.0,present,coursework_price
+techbuild-extra-kingston-kf556c40bbk2-64,Kingston FURY Beast DDR5 64 ГБ (2×32) 5600 [KF556C40BBK2-64],ram,21990.0,present,coursework_price
+techbuild-extra-px1000g,DeepCool PX1000G V2 1000W,psu,17990.0,present,coursework_price
+techbuild-extra-px1200g,DeepCool PX1200G 1200W,psu,21990.0,present,coursework_price

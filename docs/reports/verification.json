@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "unit_tests": {
+    "total": 62,
+    "passed": 62,
+    "skipped": 0
+  },
+  "frontend_source_compilation": "passed-wasm-klib",
+  "compose_syntax": "passed",
+  "shell_syntax": "passed",
+  "python_syntax": "passed",
+  "full_gradle_build": "blocked-sockets",
+  "server_full_compilation": "passed-direct-compiler",
+  "http_integration": "not-run",
+  "pdf_runtime": "not-run",
+  "browser_validation": "not-run-docker-socket-permission-denied",
+  "load_200_users": "not-run",
+  "database_restore": "not-run",
+  "frontend_wasm_link": "passed-direct-compiler",
+  "inventory_update": "new-models-prepared-not-applied-to-live-db",
+  "docker_access": "blocked-permission",
+  "wasm_validation": "passed-node",
+  "component_selection": "passed-12-unit-tests-including-real-catalog",
+  "catalog_price_audit": {
+    "source_products": 250,
+    "extras": 15,
+    "raw_missing_prices": 64,
+    "coursework_prices_added": 64,
+    "without_price": 0,
+    "priced": 265
+  },
+  "price_migration": "prepared-not-applied-to-live-db",
+  "app_version": "2026.12.03.1",
+  "catalog_compatibility": {
+    "products": 265,
+    "required_fields_complete": true,
+    "cpu_full_build_cases": 100,
+    "gpu_full_build_cases": 96,
+    "case_full_build_cases": 8,
+    "gpu_reference_power_estimates": 32
+  },
+  "source_enrichment": "prepared-import-and-existing-db-startup",
+  "update_script": "shell-syntax-passed-not-run-docker-blocked",
+  "dns_clipboard_parser": {
+    "user_example_attributes": 45,
+    "supported_categories": 8,
+    "parser_and_form_tests": 11,
+    "preview_before_apply": true,
+    "browser_ui": "not-run-docker-unavailable"
+  },
+  "session_persistence": {
+    "storage": "localStorage-token-only",
+    "restoration": "server-me-endpoint",
+    "network_failure": "retain-and-retry",
+    "expiry_hours": 8,
+    "js_storage_bridges": "passed-node-with-test-storage",
+    "browser_reload": "not-run"
+  },
+  "registration_consent": {
+    "required_on_server": true,
+    "document_snapshots": "stored-in-registration-transaction",
+    "unit_tests": 5,
+    "database_migration": "prepared-not-applied-here",
+    "browser": "not-run"
+  }
+}

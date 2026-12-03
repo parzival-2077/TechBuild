@@ -1,0 +1,7 @@
+.gradle/
+.kotlin/
+**/build/
+kotlin-js-store/
+.env
+backups/
+*.log

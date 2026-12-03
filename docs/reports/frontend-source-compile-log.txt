@@ -1,0 +1,1 @@
+info: KLIB loader: Not a Kotlin library, or a library with invalid format: /Users/pc2025/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-client-js-wasm-js/3.3.1/2ad14aed781c4a73ed4dbb421966d408a0a06686/ktor-client-js-wasm-js-3.3.1.klib

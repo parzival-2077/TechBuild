@@ -1,0 +1,1 @@
+CREATE TABLE catalog_updates (id VARCHAR(100) PRIMARY KEY, applied_at TIMESTAMPTZ NOT NULL DEFAULT now());

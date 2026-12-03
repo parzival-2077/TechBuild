@@ -1,0 +1,3 @@
+Executed actual @JsFun readSavedSession/saveSession bodies in Node with a test localStorage object.
+Passed: save/read; replace; logout removal; blocked storage handling.
+No actual token or password used. Browser reload and live HTTP were not tested.

@@ -1,0 +1,390 @@
+[
+  {
+    "category": "psu",
+    "name": "DeepCool PN650D 650W",
+    "brand": "DeepCool",
+    "description": "Блок питания 650 Вт, ATX 3.1. Цена задана для учебного магазина.",
+    "price": 699000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-pn650d",
+    "specs": {
+      "power_w": 650,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Gold",
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN650D-ATX3.1-Direct-Power-Supply/2024/17960.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN650D-ATX3.1-Direct-Power-Supply/2024/17960.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "psu",
+    "name": "DeepCool PN750M 750W",
+    "brand": "DeepCool",
+    "description": "Модульный блок питания 750 Вт, ATX 3.1. Цена задана для учебного магазина.",
+    "price": 999000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-pn750m",
+    "specs": {
+      "power_w": 750,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Gold",
+      "modular": true,
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN750M-ATX3.1-Modular-Power-Supply/2023/17877.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN750M-ATX3.1-Modular-Power-Supply/2023/17877.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "cooler",
+    "name": "DeepCool AK400",
+    "brand": "DeepCool",
+    "description": "Башенное охлаждение: вентилятор 120 мм PWM, четыре тепловые трубки. Цена задана для учебного магазина.",
+    "price": 299000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-ak400",
+    "specs": {
+      "height_mm": 155,
+      "tdp_w": 220,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler-1700-AM5/2021/15222.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler-1700-AM5/2021/15222.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "cooler",
+    "name": "DeepCool AG400",
+    "brand": "DeepCool",
+    "description": "Башенное охлаждение: вентилятор 120 мм PWM, четыре тепловые трубки. Цена задана для учебного магазина.",
+    "price": 219000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-ag400",
+    "specs": {
+      "height_mm": 150,
+      "tdp_w": 220,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1700-AM5/2022/15898.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1700-AM5/2022/15898.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "psu",
+    "name": "DeepCool PK550D 550W",
+    "brand": "DeepCool",
+    "description": "Блок питания ATX, 80 PLUS Bronze. Цена задана для учебного магазина.",
+    "price": 449000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-pk550d",
+    "specs": {
+      "power_w": 550,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Bronze",
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK550D-80-PLUS-Bronze-Power-Supply/2022/15621.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK550D-80-PLUS-Bronze-Power-Supply/2022/15621.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "psu",
+    "name": "DeepCool PK750D 750W",
+    "brand": "DeepCool",
+    "description": "Блок питания ATX, 80 PLUS Bronze. Цена задана для учебного магазина.",
+    "price": 599000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-pk750d",
+    "specs": {
+      "power_w": 750,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Bronze",
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK750D-80-PLUS-Bronze-Power-Supply/2022/15609.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK750D-80-PLUS-Bronze-Power-Supply/2022/15609.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "cooler",
+    "name": "DeepCool AK500",
+    "brand": "DeepCool",
+    "description": "Башенное охлаждение процессора. Цена задана для учебного магазина.",
+    "price": 499000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-ak500",
+    "specs": {
+      "tdp_w": 240,
+      "height_mm": 158,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA2066",
+        "LGA2011-v3",
+        "LGA2011",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK500-High-Performance-CPU-Cooler/2022/16040.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK500-High-Performance-CPU-Cooler/2022/16040.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "cooler",
+    "name": "DeepCool AK620",
+    "brand": "DeepCool",
+    "description": "Башенное охлаждение процессора. Цена задана для учебного магазина.",
+    "price": 699000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-ak620",
+    "specs": {
+      "tdp_w": 260,
+      "height_mm": 160,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA2066",
+        "LGA2011-v3",
+        "LGA2011",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620-High-Performance-CPU-Cooler/2021/13067.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620-High-Performance-CPU-Cooler/2021/13067.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "motherboard",
+    "name": "MSI B450 TOMAHAWK MAX II",
+    "brand": "MSI",
+    "description": "Плата для Ryzen AM4, включая модели Picasso. Для конкретного процессора проверьте версию BIOS по списку MSI. Цена задана для учебного магазина.",
+    "price": 1099000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-b450-tomahawk-max-ii",
+    "specs": {
+      "socket": "AM4",
+      "memory_type": "DDR4",
+      "memory_slots": 4,
+      "max_memory_gb": 128,
+      "form_factor": "ATX",
+      "chipset": "B450",
+      "cpu_families": [
+        "Picasso",
+        "Matisse"
+      ],
+      "m2_slots": 1,
+      "m2_formats": [
+        "2242",
+        "2260",
+        "2280",
+        "22110"
+      ],
+      "sata_ports": 6,
+      "source_url": "https://us.msi.com/Motherboard/B450-TOMAHAWK-MAX-II/Specification",
+      "spec_sources": [
+        "https://us.msi.com/Motherboard/B450-TOMAHAWK-MAX-II/Specification"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "motherboard",
+    "name": "MSI B560M PRO-VDH WIFI",
+    "brand": "MSI",
+    "description": "Плата для Intel Core 10/11 поколений. При CPU 10 поколения слот M2_1 недоступен; используйте M2_2. Цена задана для учебного магазина.",
+    "price": 1199000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-b560m-pro-vdh-wifi",
+    "specs": {
+      "socket": "LGA1200",
+      "memory_type": "DDR4",
+      "memory_slots": 4,
+      "max_memory_gb": 128,
+      "form_factor": "Micro-ATX",
+      "chipset": "B560",
+      "cpu_families": [
+        "Comet Lake",
+        "Rocket Lake"
+      ],
+      "m2_slots": 2,
+      "m2_formats": [
+        "2242",
+        "2260",
+        "2280"
+      ],
+      "sata_ports": 6,
+      "source_url": "https://us.msi.com/Motherboard/B560M-PRO-VDH-WIFI/Specification",
+      "spec_sources": [
+        "https://us.msi.com/Motherboard/B560M-PRO-VDH-WIFI/Specification"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "motherboard",
+    "name": "MSI PRO Z890-P WIFI",
+    "brand": "MSI",
+    "description": "Плата LGA1851 для Intel Core Ultra Series 2, память DDR5. Цена задана для учебного магазина.",
+    "price": 2799000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-pro-z890-p-wifi",
+    "specs": {
+      "socket": "LGA1851",
+      "memory_type": "DDR5",
+      "memory_slots": 4,
+      "max_memory_gb": 256,
+      "form_factor": "ATX",
+      "chipset": "Z890",
+      "cpu_families": [
+        "Arrow Lake"
+      ],
+      "m2_slots": 4,
+      "m2_formats": [
+        "2242",
+        "2260",
+        "2280"
+      ],
+      "sata_ports": 4,
+      "source_url": "https://www.msi.com/Motherboard/PRO-Z890-P-WIFI/Specification",
+      "spec_sources": [
+        "https://www.msi.com/Motherboard/PRO-Z890-P-WIFI/Specification"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "ram",
+    "name": "Kingston FURY Beast DDR5 32 ГБ (2×16) 5600 [KF556C40BBK2-32]",
+    "brand": "Kingston",
+    "description": "Комплект из двух DIMM. JEDEC 4800 MT/s, профиль XMP 5600 MT/s; разгон зависит от платы и процессора. Цена задана для учебного магазина.",
+    "price": 1199000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-kingston-kf556c40bbk2-32",
+    "specs": {
+      "memory_type": "DDR5",
+      "form_factor": "DIMM",
+      "capacity_gb": 32,
+      "modules": 2,
+      "frequency_mhz": 5600,
+      "height_mm": 34.9,
+      "source_url": "https://www.kingston.com/dataSheets/KF556C40BBK2-32.pdf",
+      "spec_sources": [
+        "https://www.kingston.com/dataSheets/KF556C40BBK2-32.pdf"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "ram",
+    "name": "Kingston FURY Beast DDR5 64 ГБ (2×32) 5600 [KF556C40BBK2-64]",
+    "brand": "Kingston",
+    "description": "Комплект из двух DIMM. JEDEC 4800 MT/s, профиль XMP 5600 MT/s; разгон зависит от платы и процессора. Цена задана для учебного магазина.",
+    "price": 2199000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-kingston-kf556c40bbk2-64",
+    "specs": {
+      "memory_type": "DDR5",
+      "form_factor": "DIMM",
+      "capacity_gb": 64,
+      "modules": 2,
+      "frequency_mhz": 5600,
+      "height_mm": 34.9,
+      "source_url": "https://www.kingston.com/dataSheets/KF556C40BBK2-64.pdf",
+      "spec_sources": [
+        "https://www.kingston.com/dataSheets/KF556C40BBK2-64.pdf"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "psu",
+    "name": "DeepCool PX1000G V2 1000W",
+    "brand": "DeepCool",
+    "description": "Модульный блок питания ATX 3.0, 1000 Вт. Цена задана для учебного магазина.",
+    "price": 1799000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-px1000g",
+    "specs": {
+      "power_w": 1000,
+      "form_factor": "ATX",
+      "length_mm": 160,
+      "efficiency": "80 PLUS Gold",
+      "modular": true,
+      "source_url": "https://deepcool.com/products/PowerSupplyUnits/powersupplyunits/PX1000G-V2-ATX-3.0-80-Plus-Gold-Power-Supply/2024/18382.shtml",
+      "spec_sources": [
+        "https://deepcool.com/products/PowerSupplyUnits/powersupplyunits/PX1000G-V2-ATX-3.0-80-Plus-Gold-Power-Supply/2024/18382.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  },
+  {
+    "category": "psu",
+    "name": "DeepCool PX1200G 1200W",
+    "brand": "DeepCool",
+    "description": "Модульный блок питания ATX 3.0, 1200 Вт. Цена задана для учебного магазина.",
+    "price": 2199000,
+    "stock": 10,
+    "sourceId": "techbuild-extra-px1200g",
+    "specs": {
+      "power_w": 1200,
+      "form_factor": "ATX",
+      "length_mm": 160,
+      "efficiency": "80 PLUS Gold",
+      "modular": true,
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/2023/16913.shtml",
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/2023/16913.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    }
+  }
+]

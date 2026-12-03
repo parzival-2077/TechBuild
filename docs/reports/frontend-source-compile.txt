@@ -1,0 +1,6 @@
+Kotlin 2.2.20 / Compose compiler / Serialization compiler
+All shared DTO and frontend Kotlin sources compiled into WASM KLIB.
+Compiler exit code: 0.
+Final WASM executable linking: exit code 0.
+Informational diagnostic: cached ktor-client-js-wasm-js-3.3.1.klib ignored as invalid; compilation/linking succeeded.
+Browser runtime validation: not performed (sockets blocked).

@@ -1,0 +1,4234 @@
+{
+  "5432677": {
+    "values": {
+      "length_mm": 320.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 288.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/390d92eb55f2ed20/videokarta-sapphire-amd-radeon-rx-7800-xt-nitro-11330-01-20g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5447969": {
+    "values": {
+      "length_mm": 320.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 285,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/72c0586fc409ed20/videokarta-kfa2-geforce-rtx-4070-ti-super-sg-black-47uzm6md6mek/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5441670": {
+    "values": {
+      "length_mm": 237.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://kfa2.com/pl/product/geforce-rtx-4060-1-click-oc-2x-v2/",
+        "https://www.dns-shop.ru/product/93826d9c94dced20/videokarta-kfa2-geforce-rtx-4060-core-black-46nsl8md9nxk/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5449201": {
+    "values": {
+      "length_mm": 261.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 220,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N407SWF3OC-12GD-rev-10/sp",
+        "https://www.dns-shop.ru/product/07e96c1fcf16ed20/videokarta-gigabyte-geforce-rtx-4070-super-windforce-oc-gv-n407swf3oc-12gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5615107": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 1000.0,
+      "power_w": 575.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/dab5d7dedf90d582/videokarta-palit-geforce-rtx-5090-gamerock-ne75090019r5-gb2020g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5421183": {
+    "values": {
+      "length_mm": 272.0,
+      "recommended_psu_w": 450.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N4060EAGLE-OC-8GD/sp",
+        "https://www.dns-shop.ru/product/eb3a3ed60b22ed20/videokarta-gigabyte-geforce-rtx-4060-eagle-oc-gv-n4060eagle-oc-8gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5446157": {
+    "values": {
+      "length_mm": 242.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 220.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/69f0bca5b8eaed20/videokarta-msi-geforce-rtx-4070-super-ventus-2x-oc-geforce-rtx-4070-super-12g-ventus-2x-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5613308": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/72372f3cd49ad9cb/videokarta-palit-geforce-rtx-5080-gamingpro-ne75080019t2-gb2031a/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5453277": {
+    "values": {
+      "length_mm": 250.0,
+      "recommended_psu_w": 600.0,
+      "power_w": 115.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/c455f512e73aed20/videokarta-palit-geforce-rtx-4060-infinity-2-ne64060019p1-1070l/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5421214": {
+    "values": {
+      "length_mm": 250.0,
+      "recommended_psu_w": 600.0,
+      "power_w": 115.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/bf41006e0b2fed20/videokarta-palit-geforce-rtx-4060-dual-ne64060019p1-1070d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5611333": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/5058d787c0eed582/videokarta-palit-geforce-rtx-5080-gamerock-ne75080019t2-gb2030g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5616717": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/fe5cfcefe77fd582/videokarta-palit-geforce-rtx-5070-ti-gamingpro-ne7507t019t2-gb2031a/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "4753435": {
+    "values": {
+      "length_mm": 245.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 170.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/ef42e95e5af71b80/videokarta-palit-geforce-rtx-3060-dual-lhr-ne63060019k9-190ad/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5616301": {
+    "values": {
+      "length_mm": 338.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/fe3b6907e449d582/videokarta-msi-geforce-rtx-5070-ti-gaming-trio-oc-plus-rtx-5070-ti-16g-gaming-trio-oc-plus/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5423685": {
+    "values": {
+      "length_mm": 199.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 165.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/bcef83cb1e36ed20/videokarta-msi-geforce-rtx-4060-ti-ventus-2x-black-oc-geforce-rtx-4060-ti-ventus-2x-black-16g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5458147": {
+    "values": {
+      "length_mm": 238.0,
+      "recommended_psu_w": 600.0,
+      "power_w": 220,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://kfa2.com/en/product/geforce-rtx-4070-super-1-click-oc-2x-v2/",
+        "https://www.dns-shop.ru/product/df050ef102d3d9cb/videokarta-kfa2-geforce-rtx-4070-super-core-black-47som7mdabck/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5421168": {
+    "values": {
+      "length_mm": 199.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/75db5ab00b1bed20/videokarta-msi-geforce-rtx-4060-ventus-2x-black-oc-geforce-rtx-4060-ventus-2x/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5411962": {
+    "values": {
+      "length_mm": 250.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 160.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7503feffde6fed20/videokarta-palit-geforce-rtx-4060-ti-dual-ne6406t019p1-1060d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5438380": {
+    "values": {
+      "length_mm": 199,
+      "recommended_psu_w": 550,
+      "power_w": 120,
+      "spec_sources": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-VENTUS-2X-WHITE-8G-OC/Specification",
+        "https://www.dns-shop.ru/product/697e6b357ec2ed20/videokarta-msi-geforce-rtx-4060-ventus-2x-white-oc-geforce-rtx-4060-ventus-2x-white-8g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5615106": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 1000.0,
+      "power_w": 600.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/96dfe7f6df90d582/videokarta-palit-geforce-rtx-5090-gamerock-oc-ne75090s19r5-gb2020g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5412485": {
+    "values": {
+      "socket": "AM5",
+      "memory_type": "DDR5",
+      "form_factor": "Standard-ATX",
+      "max_memory_gb": 256.0,
+      "memory_slots": 4.0,
+      "chipset": "AMD B650",
+      "m2_slots": 2.0,
+      "sata_ports": 4.0,
+      "m2_formats": [
+        "22110",
+        "2260",
+        "2280"
+      ],
+      "cpu_families": [
+        "Raphael",
+        "Phoenix",
+        "Granite Ridge"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/414e9c60e254ed20/materinskaa-plata-msi-b650-gaming-plus-wifi/",
+        "https://www.msi.com/Motherboard/B650-GAMING-PLUS-WIFI/Specification"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {
+      "cpu_families": [
+        "Raphael"
+      ]
+    },
+    "category": "motherboard"
+  },
+  "1679842": {
+    "values": {
+      "socket": "AM4",
+      "memory_type": "DDR4",
+      "form_factor": "Standard-ATX",
+      "max_memory_gb": 128.0,
+      "memory_slots": 4.0,
+      "chipset": "AMD B550",
+      "m2_slots": 2.0,
+      "sata_ports": 6.0,
+      "m2_formats": [
+        "22110",
+        "2242",
+        "2260",
+        "2280"
+      ],
+      "cpu_families": [
+        "Matisse",
+        "Renoir",
+        "Vermeer",
+        "Cezanne"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/232aa9f9b9a11b80/materinskaa-plata-msi-mpg-b550-gaming-plus/",
+        "https://www.msi.com/Motherboard/MPG-B550-GAMING-PLUS/Specification"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {
+      "cpu_families": [
+        "Cezanne",
+        "Matisse",
+        "Renoir",
+        "Vermeer"
+      ]
+    },
+    "category": "motherboard"
+  },
+  "5412494": {
+    "values": {
+      "socket": "LGA 1700",
+      "memory_type": "DDR5",
+      "form_factor": "Standard-ATX",
+      "max_memory_gb": 256.0,
+      "memory_slots": 4.0,
+      "chipset": "Intel B760",
+      "m2_slots": 2.0,
+      "sata_ports": 4.0,
+      "m2_formats": [
+        "22110",
+        "2242",
+        "2260",
+        "2280"
+      ],
+      "cpu_families": [
+        "Alder Lake",
+        "Raptor Lake",
+        "Raptor Lake Refresh"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/b53ec787e255ed20/materinskaa-plata-msi-b760-gaming-plus-wifi/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "motherboard"
+  },
+  "5428840": {
+    "values": {
+      "length_mm": 308.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 200.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/75d4b3ad3b33ed20/videokarta-msi-geforce-rtx-4070-ventus-3x-e-oc-geforce-rtx-4070-ventus-3x-e-12g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5432676": {
+    "values": {
+      "length_mm": 280.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 266.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/db46ca9a55f1ed20/videokarta-sapphire-amd-radeon-rx-7800-xt-pulse-11330-02-20g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5438259": {
+    "values": {
+      "length_mm": 201.0,
+      "recommended_psu_w": 500.0,
+      "power_w": 165,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N406TWF2OC-16GD/sp",
+        "https://www.dns-shop.ru/product/67540c757e24ed20/videokarta-gigabyte-geforce-rtx-4060-ti-windforce-oc-gv-n406twf2oc-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5453278": {
+    "values": {
+      "length_mm": 249.9,
+      "recommended_psu_w": 600,
+      "power_w": 115,
+      "spec_sources": [
+        "https://www.1fotrade.com/ressources/site/document/product/fiche-technique-pour-palit-rtx-4060-infinity-2-oc_11539.pdf",
+        "https://www.dns-shop.ru/product/12c9304fe73bed20/videokarta-palit-geforce-rtx-4060-infinity-2-oc-ne64060s19p1-1070l/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5444081": {
+    "values": {
+      "length_mm": 328.9,
+      "recommended_psu_w": 850,
+      "power_w": 320,
+      "spec_sources": [
+        "https://www.palit.com/palit/vgapro.php?id=5017&lang=en&tab=sp",
+        "https://www.dns-shop.ru/product/f807b264a2e6ed20/videokarta-palit-geforce-rtx-4080-super-gamingpro-ned408s019t2-1032a/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5449203": {
+    "values": {
+      "length_mm": 300.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 220,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N407SGAMING-OC-12GD/sp",
+        "https://www.dns-shop.ru/product/ccbd6c3dcf16ed20/videokarta-gigabyte-geforce-rtx-4070-super-gaming-oc-gv-n407sgaming-oc-12gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5004473": {
+    "values": {
+      "length_mm": 209.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 130,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://kfa2.ru/graphics-cards/rock/rtx30/specs",
+        "https://www.dns-shop.ru/product/5a74a34171b1ed20/videokarta-kfa2-geforce-rtx-3050-x-black-35nsl8md6yek/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5606972": {
+    "values": {
+      "length_mm": 331,
+      "recommended_psu_w": 850,
+      "power_w": 425,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/hk/Graphics-Card/GV-N409DWF3-24GD/sp",
+        "https://www.dns-shop.ru/product/b6af9004a8b5d582/videokarta-gigabyte-geforce-rtx-4090-d-windforce-gv-n409dwf3-24gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5610747": {
+    "values": {
+      "length_mm": 189,
+      "recommended_psu_w": 300,
+      "power_w": 70,
+      "spec_sources": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-3050-VENTUS-2X-E-6G-OC/Specification",
+        "https://www.dns-shop.ru/product/508738a9bc02d9cb/videokarta-msi-geforce-rtx-3050-ventus-2x-e-oc-rtx-3050-ventus-2x-e-6g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5421211": {
+    "values": {
+      "length_mm": 249.9,
+      "recommended_psu_w": 600,
+      "power_w": 130,
+      "spec_sources": [
+        "https://www.palit.com/palit/vgapro.php?id=4898&lang=en&tab=sp",
+        "https://www.dns-shop.ru/product/6b5a7dc60b2fed20/videokarta-palit-geforce-rtx-4060-dual-oc-v1-ne64060t19p1-1070d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5446754": {
+    "values": {
+      "length_mm": 307,
+      "recommended_psu_w": 700,
+      "power_w": 285,
+      "spec_sources": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-Ti-SUPER-16G-GAMING-X-SLIM/Specification",
+        "https://www.dns-shop.ru/product/57338160bbf2ed20/videokarta-msi-geforce-rtx-4070-ti-super-gaming-x-slim-rtx-4070-ti-super-16g-gaming-x-slim/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5609094": {
+    "values": {
+      "length_mm": 250,
+      "recommended_psu_w": 650,
+      "power_w": 160,
+      "spec_sources": [
+        "https://www.kns.ru/product/videokarta-palit-nvidia-geforce-rtx-4060-ti-dual-8gb-ne6406t019p1-1048d/characteristics/",
+        "https://www.dns-shop.ru/product/7e32a328b373d21a/videokarta-palit-geforce-rtx-4060-ti-dual-v1-ne6406t019p1-1048d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5617120": {
+    "values": {
+      "length_mm": 303,
+      "recommended_psu_w": 850,
+      "power_w": 360,
+      "spec_sources": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-5080-16G-VENTUS-3X-OC-WHITE/Specification",
+        "https://www.dns-shop.ru/product/ca753880eaadd582/videokarta-msi-geforce-rtx-5080-ventus-3x-white-oc-rtx-5080-16g-ventus-3x-oc-white/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5478230": {
+    "values": {
+      "length_mm": 269.1,
+      "recommended_psu_w": 650,
+      "power_w": 165,
+      "spec_sources": [
+        "https://www.palit.com/palit/vgapro.php?id=5191&lang=en&pn=NE6406T019P1-1048L&tab=sp",
+        "https://www.dns-shop.ru/product/c159df7b4d50d0a4/videokarta-palit-geforce-rtx-4060-ti-white-ne6406t019p1-1048l/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5404475": {
+    "values": {
+      "length_mm": 209,
+      "recommended_psu_w": 550,
+      "power_w": 130,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://kfa2.ru/graphics-cards/rock/rtx30/specs",
+        "https://www.dns-shop.ru/product/f6ddae74be44ed20/videokarta-kfa2-geforce-rtx-3050-x-white-35nsl8md5wek/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5613389": {
+    "values": {
+      "length_mm": 340.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N507TGAMING-OC-16GD/sp",
+        "https://www.dns-shop.ru/product/1ce0285fd4b4d582/videokarta-gigabyte-geforce-rtx-5070-ti-gaming-oc-gv-n507tgaming-oc-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5428212": {
+    "values": {
+      "length_mm": 251.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://kfa2.com/en/product/geforce-rtx-4060-ex-1-click-oc/",
+        "https://www.dns-shop.ru/product/e4615b8a3686ed20/videokarta-kfa2-geforce-rtx-4060-x-black-46nsl8md8mek/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5613399": {
+    "values": {
+      "length_mm": 282.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 250,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N5070WF3OC-12GD/sp",
+        "https://www.dns-shop.ru/product/3e9973b9d4b9d582/videokarta-gigabyte-geforce-rtx-5070-windforce-oc-sff-gv-n5070wf3oc-12gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5496274": {
+    "values": {
+      "length_mm": 227.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx4060-o8g-evo/techspec/",
+        "https://www.dns-shop.ru/product/5256129b85e7d21a/videokarta-asus-geforce-rtx-4060-dual-evo-oc-dual-rtx4060-o8g-evo/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "4758926": {
+    "values": {
+      "length_mm": 235.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 170.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/55cc9b9165b71b80/videokarta-msi-geforce-rtx-3060-ventus-2x-oc-lhr-rtx-3060-ventus-2x-12g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5421187": {
+    "values": {
+      "length_mm": 281.0,
+      "recommended_psu_w": 450.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N4060GAMING-OC-8GD/sp",
+        "https://www.dns-shop.ru/product/81c18b2f0b23ed20/videokarta-gigabyte-geforce-rtx-4060-gaming-oc-gv-n4060gaming-oc-8gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5414640": {
+    "values": {
+      "length_mm": 247.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 160.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/62d91971ef0ded20/videokarta-msi-geforce-rtx-4060-ti-gaming-x-geforce-rtx-4060-ti-gaming-x-8g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5428793": {
+    "values": {
+      "length_mm": 179.0,
+      "recommended_psu_w": 300.0,
+      "power_w": 90.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/13206ee93b0aed20/videokarta-msi-geforce-gtx-1650-d6-ventus-xs-ocv3-geforce-gtx-1650-d6-ventus-xs-ocv3/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612409": {
+    "values": {
+      "length_mm": 357.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/0f22a4dacef2d582/videokarta-msi-geforce-rtx-5080-vanguard-soc-rtx-5080-16g-vanguard-soc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5609721": {
+    "values": {
+      "length_mm": 209.0,
+      "recommended_psu_w": 300.0,
+      "power_w": 70.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/e9ebbaa5b6a5d9cb/videokarta-kfa2-geforce-rtx-3050-x-black-35nrldhp9odk/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5432705": {
+    "values": {
+      "length_mm": 251.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/6745c3805607ed20/videokarta-kfa2-geforce-rtx-4060-x-white-46nsl8md8nwk/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612408": {
+    "values": {
+      "length_mm": 338.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/b3ea0184cef1d582/videokarta-msi-geforce-rtx-5080-gaming-trio-oc-rtx-5080-16g-gaming-trio-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5444063": {
+    "values": {
+      "length_mm": 269.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 220.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/61691ccea2e4ed20/videokarta-palit-geforce-rtx-4070-super-dual-oc-ned407ss19k9-1043d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612392": {
+    "values": {
+      "length_mm": 288.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 304,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp",
+        "https://www.dns-shop.ru/product/d4bc40ceceecd9cb/videokarta-gigabyte-amd-radeon-9070-xt-gaming-oc-gv-r9070xtgaming-oc-16gd/",
+        "https://www.amd.com/en/products/specifications/graphics.html"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5460386": {
+    "values": {
+      "length_mm": 198.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 170,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N3060WF2OC-12GD-rev-20/sp",
+        "https://www.dns-shop.ru/product/12d0fed31355d9cb/videokarta-gigabyte-geforce-rtx-3060-windforce-oc-rev-20-gv-n3060wf2oc-12gd-20/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5421182": {
+    "values": {
+      "length_mm": 192.0,
+      "recommended_psu_w": 450.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N4060WF2OC-8GD/sp",
+        "https://www.dns-shop.ru/product/86977d190b22ed20/videokarta-gigabyte-geforce-rtx-4060-windforce-oc-gv-n4060wf2oc-8gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5454909": {
+    "values": {
+      "length_mm": 307.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 245.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/66129102f08ad582/videokarta-msi-geforce-rtx-4070-super-gaming-x-slim-geforce-rtx-4070-super-12g-gaming-x-slim/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "4867261": {
+    "values": {
+      "length_mm": 193.0,
+      "recommended_psu_w": 500.0,
+      "power_w": 140.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/0f5a9f8b1520ed20/videokarta-sapphire-amd-radeon-rx-6600-pulse-11310-01-20g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5414648": {
+    "values": {
+      "length_mm": 199.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 160.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/5b2f3ca6ef0eed20/videokarta-msi-geforce-rtx-4060-ti-ventus-2x-black-oc-geforce-rtx-4060-ti-ventus-2x-black-8g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5613391": {
+    "values": {
+      "length_mm": 304.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N507TWF3OC-16GD/sp",
+        "https://www.dns-shop.ru/product/337858f9d4b5d582/videokarta-gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-gv-n507twf3oc-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "4811166": {
+    "values": {
+      "length_mm": 282.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 170,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N3060GAMING-OC-12GD-rev-20/sp",
+        "https://www.dns-shop.ru/product/1110e3f5aef22eb1/videokarta-gigabyte-geforce-rtx-3060-gaming-oc-lhr-gv-n3060gaming-oc-12gd-rev20/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612410": {
+    "values": {
+      "length_mm": 303.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/4a37c3abcef2d582/videokarta-msi-geforce-rtx-5080-ventus-3x-oc-plus-rtx-5080-16g-ventus-3x-oc-plus/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5433103": {
+    "values": {
+      "length_mm": 320.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 270.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/774b56ee5796ed20/videokarta-sapphire-amd-radeon-rx-7800-xt-pure-oc-11330-03/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5494545": {
+    "values": {
+      "length_mm": 294.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 285.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/a820bab67eecd0a4/videokarta-palit-geforce-rtx-4070-ti-super-infinity-3-oc-ned47tss19t2-1043s/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5616295": {
+    "values": {
+      "length_mm": 303.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/86357c17e448d582/videokarta-msi-geforce-rtx-5070-ti-ventus-3x-oc-rtx-5070-ti-16g-ventus-3x-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5458161": {
+    "values": {
+      "length_mm": 323.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 285.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/9da8c79802dbd9cb/videokarta-kfa2-geforce-rtx-4070-ti-super-x-3-fan-black-47uzm6md7jdk/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5621537": {
+    "values": {
+      "length_mm": 303.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/295c324602d6d9cb/videokarta-msi-geforce-rtx-5070-ti-shadow-3x-oc-rtx-5070-ti-16g-shadow-3x-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5482801": {
+    "values": {
+      "length_mm": 331.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 285,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N407TSWF3MAX-OC-16GD/sp",
+        "https://www.dns-shop.ru/product/19a2d6e059ffd582/videokarta-gigabyte-geforce-rtx-4070-ti-super-windforce-max-oc-gv-n407tswf3max-oc-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5616299": {
+    "values": {
+      "length_mm": 357.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/507f4b2fe449d582/videokarta-msi-geforce-rtx-5070-ti-vanguard-soc-launch-edition-rtx-5070-ti-16g-vanguard-soc-launch-edition/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5617115": {
+    "values": {
+      "length_mm": 357.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/0447724eeaacd582/videokarta-msi-geforce-rtx-5070-ti-vanguard-soc-rtx-5070-ti-16g-vanguard-soc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5617114": {
+    "values": {
+      "length_mm": 302.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 250.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/8f0eced0eaa9d582/videokarta-msi-geforce-rtx-5070-ventus-3x-oc-rtx-5070-12g-ventus-3x-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5616705": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3439d87ae77ed582/videokarta-palit-geforce-rtx-5070-ti-gamerock-ne7507t019t2-gb2030g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612874": {
+    "values": {
+      "length_mm": 303.0,
+      "power_w": 400.0,
+      "recommended_psu_w": 850,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3bdb9e0bd2f2d9cb/videokarta-kfa2-geforce-rtx-5080-core-oc-3fan-rgb-black-58nzn6mdbbok/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5447635": {
+    "values": {
+      "length_mm": 250.0,
+      "recommended_psu_w": 600.0,
+      "power_w": 192.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7de11280c0ebed20/videokarta-sapphire-amd-radeon-rx-7600-xt-pulse-gaming-oc-11339-04-20g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5447938": {
+    "values": {
+      "length_mm": 301.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 220,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.asus.com/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx4070s-o12g-gaming/techspec/",
+        "https://www.dns-shop.ru/product/33261ed8c400ed20/videokarta-asus-geforce-rtx-4070-super-tuf-gaming-oc-edition-tuf-rtx4070s-o12g-gaming/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612413": {
+    "values": {
+      "length_mm": 338.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/f4289d71cef2d582/videokarta-msi-geforce-rtx-5080-gaming-trio-oc-white-rtx-5080-16g-gaming-trio-oc-white/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5447560": {
+    "values": {
+      "length_mm": 330.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 320,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N408SWF3V2-16GD/sp",
+        "https://www.dns-shop.ru/product/6ef13a69c0c6ed20/videokarta-gigabyte-geforce-rtx-4080-super-windforce-v2-gv-n408swf3v2-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "4866716": {
+    "values": {
+      "length_mm": 200.0,
+      "recommended_psu_w": 500.0,
+      "power_w": 132,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.powercolor.com/product-detail23.htm",
+        "https://www.dns-shop.ru/product/7c767bd1144bed20/videokarta-powercolor-amd-radeon-rx-6600-fighter-axrx-6600-8gbd6-3dh/",
+        "https://www.amd.com/en/products/specifications/graphics.html"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5073885": {
+    "values": {
+      "length_mm": 337.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 450,
+      "spec_sources": [
+        "https://us.msi.com/Graphics-Card/GeForce-RTX-4090-GAMING-X-TRIO-24G/Specification",
+        "https://www.dns-shop.ru/product/f915196e33faed20/videokarta-msi-geforce-rtx-4090-gaming-x-trio-rtx-4090-gaming-x-trio-24g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5423692": {
+    "values": {
+      "length_mm": 240.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 185.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/a8002d751e3aed20/videokarta-sapphire-amd-radeon-rx-7600-pulse-gaming-oc-11324-01-20g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5423683": {
+    "values": {
+      "length_mm": 308.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/966d790e1e35ed20/videokarta-msi-geforce-rtx-4060-ventus-3x-oc-geforce-rtx-4060-ventus-3x-8g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5483310": {
+    "values": {
+      "length_mm": 269.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 200.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/f691526d5ac6d9cb/videokarta-palit-geforce-rtx-4070-dual-oc-ne64070s19k9-1048d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5428799": {
+    "values": {
+      "length_mm": 205.0,
+      "recommended_psu_w": 500.0,
+      "power_w": 115.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/f6a696bd3b11ed20/videokarta-msi-geforce-rtx-3050-ventus-2x-xs-oc-rtx-3050-ventus-2x-xs-8g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5444028": {
+    "values": {
+      "length_mm": 322.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 320.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/254f0e37a2d0ed20/videokarta-msi-geforce-rtx-4080-super-gaming-x-slim-912-v511-231/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5438280": {
+    "values": {
+      "length_mm": 320.0,
+      "recommended_psu_w": 800.0,
+      "power_w": 420.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/c472ac3f7e39ed20/videokarta-sapphire-amd-radeon-rx-7900-xtx-nitro-vapor-x-11322-01/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5480293": {
+    "values": {
+      "length_mm": 205.0,
+      "recommended_psu_w": 500.0,
+      "power_w": 115.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/0fc2eff8538ed582/videokarta-msi-geforce-rtx-3050-ventus-2x-xs-white-oc-rtx-3050-ventus-2x-xs-white-8g-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5438246": {
+    "values": {
+      "length_mm": 250.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 165.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/69e7970e7e14ed20/videokarta-palit-geforce-rtx-4060-ti-jetstream-ne6406t019t1-1061j/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "9064299": {
+    "values": {
+      "length_mm": 261.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 220,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N407SEAGLE-OC-12GD/sp",
+        "https://www.dns-shop.ru/product/38f0e0bcbc210923/videokarta-gigabyte-geforce-rtx-4070-super-eagle-oc-gv-n407seagle-oc-12gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5429430": {
+    "values": {
+      "length_mm": 250.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 115,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.inno3d.com/product/inno3d-geforce-rtx-4060-twin-x2",
+        "https://www.dns-shop.ru/product/084381ea3ff6ed20/videokarta-inno3d-geforce-rtx-4060-twin-x2-n40602-08d6-173051n/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5617108": {
+    "values": {
+      "length_mm": 338.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 250.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/a356cf29eaa7d9cb/videokarta-msi-geforce-rtx-5070-gaming-trio-oc-rtx-5070-12g-gaming-trio-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5431980": {
+    "values": {
+      "length_mm": 322.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 263,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.powercolor.com/product-detail31.htm",
+        "https://www.dns-shop.ru/product/47734b26520bed20/videokarta-powercolor-amd-radeon-rx-7800-xt-hellhound-rx7800xt-16g-loc/",
+        "https://www.amd.com/en/products/specifications/graphics.html"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5612289": {
+    "values": {
+      "length_mm": 326.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 450,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.asus.com/jp/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx4090-o24g-og-gaming/techspec/",
+        "https://www.dns-shop.ru/product/dc960af1ce37d9cb/videokarta-asus-geforce-rtx-4090-tuf-gaming-og-oc-edition-tuf-rtx4090-o24g-og-gaming/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5447550": {
+    "values": {
+      "length_mm": 342.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 320,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N408SGAMING-OC-16GD/sp",
+        "https://www.dns-shop.ru/product/9bcd02bbc0c3ed20/videokarta-gigabyte-geforce-rtx-4080-super-gaming-oc-gv-n408sgaming-oc-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5613312": {
+    "values": {
+      "length_mm": 303.0,
+      "recommended_psu_w": 850.0,
+      "power_w": 360.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/9fdccd56d49cd9cb/videokarta-msi-geforce-rtx-5080-ventus-3x-oc-rtx-5080-16g-ventus-3x-oc/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5606596": {
+    "values": {
+      "length_mm": 316.0,
+      "recommended_psu_w": 700.0,
+      "power_w": 295.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/5d1db06aa879d582/videokarta-kfa2-geforce-rtx-4070-ti-super-grand-edition-3fan-rgb-black-oc-47uzm5mdak3k/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5076026": {
+    "values": {
+      "length_mm": 329.0,
+      "recommended_psu_w": 1000.0,
+      "power_w": 450.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/be6c7d353ed3ed20/videokarta-palit-geforce-rtx-4090-gamerock-ned4090019sb-1020g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5616725": {
+    "values": {
+      "length_mm": 332.0,
+      "recommended_psu_w": 650.0,
+      "power_w": 250.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/db789f5be780d582/videokarta-palit-geforce-rtx-5070-gamingpro-ne75070019k9-gb2050a/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "4768177": {
+    "values": {
+      "length_mm": 285.0,
+      "recommended_psu_w": 550.0,
+      "power_w": 170,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/f9117e0677552eb0/videokarta-kfa2-geforce-rtx-3060-x-black-lhr-36nol7md2nek/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5483311": {
+    "values": {
+      "length_mm": 269.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 200.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/96496a515ac7d9cb/videokarta-palit-geforce-rtx-4070-dual-ne64070019k9-1048d/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5613392": {
+    "values": {
+      "length_mm": 340.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 300,
+      "power_basis": "reference_tgp",
+      "spec_sources": [
+        "https://www.gigabyte.com/Graphics-Card/GV-N507TAERO-OC-16GD/sp",
+        "https://www.dns-shop.ru/product/a1441ef7d4b5d582/videokarta-gigabyte-geforce-rtx-5070-ti-aero-oc-gv-n507taero-oc-16gd/",
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5483266": {
+    "values": {
+      "length_mm": 269.0,
+      "recommended_psu_w": 750.0,
+      "power_w": 200.0,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/c91d3b665abbd9cb/videokarta-palit-geforce-rtx-4070-white-oc-ne64070s19k9-1048l/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "gpu"
+  },
+  "5054481": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 89.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 60,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/ebd4f363fcc7ed20/processor-intel-core-i3-12100-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "9956761": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 148.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/641859136153d715/processor-intel-core-i5-13400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054485": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/2167ec08fccaed20/processor-intel-core-i7-12700k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5613051": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM5",
+        "https://www.dns-shop.ru/product/9a818bb1d39cd9cb/processor-amd-ryzen-5-7400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5441942": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 120,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/10328a2e95a9ed20/processor-amd-ryzen-9-7950x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444377": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Cezanne",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/0ffb4136a544ed20/processor-amd-ryzen-5-5500gt-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5495555": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM5",
+        "https://www.dns-shop.ru/product/557cdbf88099d21a/processor-amd-ryzen-5-7600x3d-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054484": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 180.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/9868485efcc9ed20/processor-intel-core-i7-12700-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054112": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 241.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/81a893f2fb7ced20/processor-intel-core-i9-12900kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5076233": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 253.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/1e48b8b03f94ed20/processor-intel-core-i7-13700k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5057919": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 117.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/d3c6a3f806feed20/processor-intel-core-i5-12400-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5026134": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Cezanne",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/2779e1d6afeced20/processor-amd-ryzen-5-5500-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054229": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/f6f618bafc03ed20/processor-intel-core-i5-12600k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5053942": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 89,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 60,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/17a2a50efb69ed20/processor-intel-core-i3-12100-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5485533": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/77c675886114d582/processor-amd-ryzen-7-9700x-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5074819": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 105.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 105,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/5825b93b38afed20/processor-amd-ryzen-5-7600x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5026130": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/6d7a8c58afebed20/processor-amd-ryzen-5-5600-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436620": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/c6ce956d7234ed20/processor-intel-core-i7-14700k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5456428": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Phoenix",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/8c2730e1f880d582/processor-amd-ryzen-7-8700f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436613": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 181,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/ac0757587232ed20/processor-intel-core-i5-14600k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5076260": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 253.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/d7aa03be3f9ded20/processor-intel-core-i9-13900k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5413689": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html",
+        "https://www.dns-shop.ru/product/de177556e959ed20/processor-amd-ryzen-7-7700-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436614": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 181.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/163592727233ed20/processor-intel-core-i5-14600kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5062782": {
+    "values": {
+      "socket": "LGA 1200",
+      "family": "Intel Comet Lake-S",
+      "power_w": 58.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 58,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/de19264516f2ed20/processor-intel-pentium-gold-g6405-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5448239": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 148.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/73ad97ecc58fed20/processor-intel-core-i5-14400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5603505": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Renoir",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/57c83df99ce7d582/processor-amd-ryzen-5-pro-4655g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444656": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Phoenix",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7bbd39f9aec7ed20/processor-amd-ryzen-5-8600g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444973": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 219.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/36e7cad9b04fed20/processor-intel-core-i7-14700f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436633": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 253.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/011cda247238ed20/processor-intel-core-i9-14900kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5601970": {
+    "values": {
+      "socket": "LGA 1851",
+      "family": "Intel Arrow Lake-S",
+      "power_w": 250.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/a59ca7199761d9cb/processor-intel-core-ultra-9-285k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5099054": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 154.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2e9716daa750ed20/processor-intel-core-i5-13500-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054464": {
+    "values": {
+      "socket": "LGA 1200",
+      "family": "Intel Comet Lake-S",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/1956527ffcc1ed20/processor-intel-core-i5-10400-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444093": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 148.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7ab0ea13a2e9ed20/processor-intel-core-i5-14400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054840": {
+    "values": {
+      "socket": "LGA 1200",
+      "family": "Intel Comet Lake-S",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/155c08a2fd8eed20/processor-intel-core-i5-10400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5062794": {
+    "values": {
+      "socket": "LGA 1200",
+      "family": "Intel Comet Lake-S",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/78f8884016f4ed20/processor-intel-core-i3-10105-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5449096": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 105,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/5f88d7decca9ed20/processor-amd-ryzen-7-5700x3d-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5062802": {
+    "values": {
+      "socket": "LGA1200",
+      "family": "Intel Rocket Lake-S",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/313291ae16f6ed20/processor-intel-core-i5-11600kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5495550": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM5",
+        "https://www.dns-shop.ru/product/a9ee92ad8097d21a/processor-amd-ryzen-5-7600x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5057562": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 58,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 58,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/a1d8e652064fed20/processor-intel-core-i3-12100f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436628": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 253.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/4400b6287237ed20/processor-intel-core-i9-14900k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5076227": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 181.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/9d0e9a293f90ed20/processor-intel-core-i5-13600kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5099598": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 110.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 60,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3a259a25a8ebed20/processor-intel-core-i3-13100-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "1372660": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Picasso",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/5b3c1e3b90d51b80/processor-amd-ryzen-5-3400g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5431246": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/d4bde9994d11ed20/processor-amd-ryzen-5-7500f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5056102": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 117.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/e24ace9301c0ed20/processor-intel-core-i5-12400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5465343": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 170.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 170,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/b28701d724a2d582/processor-amd-ryzen-9-9950x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5076186": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 181.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/1df948c13f1aed20/processor-intel-core-i5-13600k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054483": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 117.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/0a2114a7fcc9ed20/processor-intel-core-i5-12400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5026124": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/96054164afeaed20/processor-amd-ryzen-7-5700x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444959": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/ddfbe6adb047ed20/processor-intel-core-i5-14400-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436612": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 181,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/753540457232ed20/processor-intel-core-i5-14600k-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5099223": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/5a516e3ea791ed20/processor-intel-core-i7-13700f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5413686": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+        "https://www.dns-shop.ru/product/93478ee7e957ed20/processor-amd-ryzen-5-7600-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5055860": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/9cbce4510180ed20/processor-intel-core-i7-12700f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5447553": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Phoenix",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/4ac04979c0c4ed20/processor-amd-ryzen-5-8500g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5026143": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Renoir",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM4",
+        "https://www.dns-shop.ru/product/d237e136aff1ed20/processor-amd-ryzen-5-4500-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5076248": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/885e95283f99ed20/processor-intel-core-i7-13700kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444952": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/e9fd5db5b043ed20/processor-intel-core-i7-14700-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5401166": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 148,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/5cef712fafefed20/processor-intel-core-i5-13400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054221": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Cezanne",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/6467bfc8fbfded20/processor-amd-ryzen-5-5600g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5062790": {
+    "values": {
+      "socket": "LGA1200",
+      "family": "Intel Comet Lake-S",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/92f0170516f3ed20/processor-intel-core-i3-10100-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054490": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/b4db283bfccbed20/processor-amd-ryzen-9-5900x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5436622": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 253.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2a24e2837235ed20/processor-intel-core-i7-14700kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444274": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 120.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 120,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/3ecad0b7a46fed20/processor-amd-ryzen-7-7800x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5465348": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 120.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 120,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/02fda71c24a4d582/processor-amd-ryzen-9-9900x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5603456": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 120,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 120,
+      "spec_sources": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
+        "https://www.dns-shop.ru/product/745c99ae9cdfd582/processor-amd-ryzen-7-9800x3d-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5431247": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/a06adcaf4d15ed20/processor-amd-ryzen-5-7500f-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5057990": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 190.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/9525d6f70717ed20/processor-intel-core-i7-12700kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054105": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/ee41c253fb7bed20/processor-intel-core-i5-12600kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054471": {
+    "values": {
+      "socket": "LGA1200",
+      "family": "Intel Rocket Lake-S",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/64bfbe9ffcc6ed20/processor-intel-core-i5-11400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054065": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/4e48fbd4fb77ed20/processor-amd-ryzen-7-5800x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5074829": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/75bdc52138b2ed20/processor-amd-ryzen-7-7700x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5073619": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Picasso",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM4",
+        "https://www.dns-shop.ru/product/588277aa3347ed20/processor-amd-ryzen-3-3200g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5601980": {
+    "values": {
+      "socket": "LGA1851",
+      "family": "Intel Arrow Lake-S",
+      "power_w": 250,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/241063/intel-core-ultra-7-processor-265k-30m-cache-up-to-5-50-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/f1b00ae6976dd9cb/processor-intel-core-ultra-7-265k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054480": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 46,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 46,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/219435/intel-pentium-gold-g7400-processor-6m-cache-3-70-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/47cd0557fcc7ed20/processor-intel-pentium-gold-g7400-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5413691": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/13571165e95ded20/processor-amd-ryzen-9-7900-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054489": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Matisse",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM4",
+        "https://www.dns-shop.ru/product/39783e4afccbed20/processor-amd-ryzen-5-3600-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5456434": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Phoenix",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7c16c17ff883d582/processor-amd-ryzen-5-8400f-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5465350": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2791553c24a5d582/processor-amd-ryzen-7-9700x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "9956747": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-S",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/bb8a9b6f13b8342b/processor-intel-core-i5-13400-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5062822": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 65.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/61d281e916f9ed20/processor-amd-ryzen-5-5600x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5465353": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/89737ee324a6d9cb/processor-amd-ryzen-5-9600x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444376": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Cezanne",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/7ab10bfaa543ed20/processor-amd-ryzen-5-5600gt-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5063032": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/58fc099217abed20/processor-amd-ryzen-9-5950x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5057634": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/3a3f7b720655ed20/processor-amd-ryzen-7-5800x-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5603455": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 120.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 120,
+      "spec_sources": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
+        "https://www.dns-shop.ru/product/104767799cdfd582/processor-amd-ryzen-7-9800x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5601982": {
+    "values": {
+      "socket": "LGA1851",
+      "family": "Intel Arrow Lake-S",
+      "power_w": 250,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/241062/intel-core-ultra-7-processor-265kf-30m-cache-up-to-5-50-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/885881ff976fd9cb/processor-intel-core-ultra-7-265kf-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5054487": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Alder Lake-S",
+      "power_w": 125,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 125,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/b1479f2ffccaed20/processor-intel-core-i9-12900k-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5612513": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Granite Ridge",
+      "power_w": 170.0,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "base_power_w": 170,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/4b4450decf2bd582/processor-amd-ryzen-9-9950x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5062741": {
+    "values": {
+      "socket": "LGA1200",
+      "family": "Intel Rocket Lake-S",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/212270/intel-core-i511400-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+        "https://www.dns-shop.ru/product/3e2d489416f5ed20/processor-intel-core-i5-11400-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444946": {
+    "values": {
+      "socket": "LGA1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 60,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 60,
+      "spec_sources": [
+        "https://www.intel.com/content/dam/support/us/en/documents/processors/Intel-Core-Desktop-Boxed-Processors-Comparison-Chart.pdf",
+        "https://www.dns-shop.ru/product/f450530eb03ded20/processor-intel-core-i3-14100-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5074938": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 170,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/94e74a2e3944ed20/processor-amd-ryzen-9-7950x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444300": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105.0,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 105,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/f2c7468da491ed20/processor-amd-ryzen-7-5700x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5440636": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Cezanne",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "base_power_w": 65,
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/f55e40278e65ed20/processor-amd-ryzen-5-5600g-box/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5074935": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Raphael",
+      "power_w": 170,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/7a2387593941ed20/processor-amd-ryzen-9-7900x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5024068": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Vermeer",
+      "power_w": 105,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/7b0f8dd8aa4fed20/processor-amd-ryzen-7-5800x3d-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5075341": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Cezanne",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/971f9eef3a4bed20/processor-amd-ryzen-7-5700g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5444651": {
+    "values": {
+      "socket": "AM5",
+      "family": "AMD Phoenix",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR5"
+      ],
+      "spec_sources": [
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+        "https://www.dns-shop.ru/product/e210c892aec6ed20/processor-amd-ryzen-7-8700g-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5065686": {
+    "values": {
+      "socket": "AM4",
+      "family": "AMD Matisse",
+      "power_w": 65,
+      "supported_ram_types": [
+        "DDR4"
+      ],
+      "spec_sources": [
+        "https://www.asrock.com/support/cpu.asp?s=AM4",
+        "https://www.dns-shop.ru/product/4eae94861ec4ed20/processor-amd-ryzen-7-3700x-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5449023": {
+    "values": {
+      "socket": "LGA 1700",
+      "family": "Intel Raptor Lake-R",
+      "power_w": 253.0,
+      "supported_ram_types": [
+        "DDR4",
+        "DDR5"
+      ],
+      "base_power_w": 150,
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2114a912cc9eed20/processor-intel-core-i9-14900ks-oem/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "cpu"
+  },
+  "5053494": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 16.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/bb6fb3a7fad5ed20/operativnaa-pamat-kingston-fury-beast-black-kf432c16bbk216-16-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "4847440": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 16.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/f5054e5aea99d763/operativnaa-pamat-adata-xpg-gammix-d20-ax4u32008g16a-dcbk20-16-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "4846986": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3600.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/e4f8b8f5e9f0d763/operativnaa-pamat-adata-xpg-spectrix-d50-rgb-ax4u360016g18i-dw50-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5072382": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3f208dfc2f3ded20/operativnaa-pamat-kingston-fury-beast-black-kf432c16bb1k232-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5422784": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/79bf17671638ed20/operativnaa-pamat-adata-xpg-gammix-d35-ax4u320016g16a-dtbkd35-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "4847401": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 64,
+      "modules": 2,
+      "frequency_mhz": 3200,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/characteristics/35e0980fea98d763/operativnaa-pamat-adata-xpg-gammix-d20-ax4u320032g16a-dcbk20-64-gb/",
+        "https://www.dns-shop.ru/product/35e0980fea98d763/operativnaa-pamat-adata-xpg-gammix-d20-ax4u320032g16a-dcbk20-64-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "4847395": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3d1e3268ea97d763/operativnaa-pamat-adata-xpg-gammix-d20-ax4u360016g18i-dcbk20-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "9127985": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/98536d13a36a9c3c/operativnaa-pamat-ardor-gaming-reaper-dgsb432gb3200c18dc-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "4847436": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/028eddb6ea99d763/operativnaa-pamat-adata-xpg-gammix-d20-ax4u320016g16a-dcbk20-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5422757": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 16.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/e74c66fe162ded20/operativnaa-pamat-adata-xpg-gammix-d35-ax4u32008g16a-dtwhd35-16-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5035383": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/90af6f65c774ed20/operativnaa-pamat-gskill-aegis-f4-3200c16d-32gis-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5095787": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 16.0,
+      "modules": 1.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/30df4dc7989fed20/operativnaa-pamat-apacer-tex-ah4u16g32c28ytbaa-1-16-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5053541": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/9ed60ce7fae5ed20/operativnaa-pamat-kingston-fury-beast-black-kf432c16bbk232-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5422778": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 16.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/1b99765b1634ed20/operativnaa-pamat-adata-xpg-spectrix-d35g-rgb-ax4u32008g16a-dtbkd35g-16-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5447892": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3600.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/e0213968c3eaed20/operativnaa-pamat-kingston-fury-renegade-kf436c16rb12k232-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "4765627": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 8.0,
+      "modules": 1.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2638dc9072733332/operativnaa-pamat-apacer-el08g21gsh-8-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5053566": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 64.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/a3191630faebed20/operativnaa-pamat-kingston-fury-beast-black-kf432c16bbk264-64-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5422785": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/d3054d361638ed20/operativnaa-pamat-adata-xpg-gammix-d35-ax4u320016g16a-dtwhd35-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5433310": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 32.0,
+      "modules": 2.0,
+      "frequency_mhz": 3600.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/12d0fa5c584fed20/operativnaa-pamat-adata-xpg-gammix-d35-ax4u360016g18i-dtbkd35-32-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5035139": {
+    "values": {
+      "memory_type": "DDR4",
+      "capacity_gb": 16.0,
+      "modules": 2.0,
+      "frequency_mhz": 3200.0,
+      "form_factor": "DIMM",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2117ec86c6aded20/operativnaa-pamat-gskill-aegis-f4-3200c16d-16gis-16-gb/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "ram"
+  },
+  "5052347": {
+    "values": {
+      "interface": "NVMe",
+      "m2_format": "2280",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/ebe85c03f765ed20/500-gb-m2-nvme-nakopitel-samsung-980-mz-v8v500bw/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5412016": {
+    "values": {
+      "interface": "NVMe",
+      "m2_format": "2280",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/233e2dc3de8fed20/2000-gb-m2-nvme-nakopitel-samsung-990-pro-mz-v9p2t0bw/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5041698": {
+    "values": {
+      "interface": "NVMe",
+      "m2_format": "2280",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2f1ccf93dc09ed20/1000-gb-m2-nvme-nakopitel-samsung-980-mz-v8v1t0bw/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "1337437": {
+    "values": {
+      "interface": "NVMe",
+      "m2_format": "2280",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/134e19be243b1b80/1000-gb-m2-nvme-nakopitel-adata-xpg-gammix-s11-pro-agammixs11p-1tt-c/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "9942157": {
+    "values": {
+      "interface": "NVMe",
+      "m2_format": "2280",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/39779619c38e0fd2/1000-gb-m2-nvme-nakopitel-samsung-990-pro-mz-v9p1t0bw/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5422677": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/fd869edb157eed20/1-tb-zestkij-disk-wd-purple-wd11purz/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5422517": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7b39030b14a5ed20/4-tb-zestkij-disk-wd-blue-wd40ezax/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5053776": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/0d956ae0fb4aed20/18-tb-zestkij-disk-toshiba-mg09-mg09aca18te/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5434321": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/db9feaf15db4ed20/6-tb-zestkij-disk-wd-red-plus-wd60efpx/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5091003": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/4dec844e7c54ed20/10-tb-zestkij-disk-seagate-exos-7e10-st10000nm017b/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5054910": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/b4738de0fda7ed20/8-tb-zestkij-disk-seagate-exos-7e10-st8000nm017b/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5045755": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/59076c2ce65ced20/2-tb-zestkij-disk-seagate-barracuda-st2000dm008/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5082785": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/794c0e225a81ed20/10-tb-zestkij-disk-seagate-exos-x18-st10000nm018g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5045764": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/22eb83dee65eed20/4-tb-zestkij-disk-seagate-skyhawk-st4000vx013/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5419517": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/540a035f00eaed20/2-tb-zestkij-disk-seagate-skyhawk-st2000vx017/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5048547": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/b393a67eed70ed20/16-tb-zestkij-disk-seagate-exos-x16-st16000nm001g/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5057995": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/08bac048071aed20/16-tb-zestkij-disk-seagate-exos-x18-st16000nm000j/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5413150": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3c44a7bee4d7ed20/8-tb-zestkij-disk-seagate-skyhawk-st8000vx010/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5421205": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/8c3a40b90b2aed20/6-tb-zestkij-disk-wd-purple-surveillance-wd64purz/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5604491": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7302c5dca0d0d582/8-tb-zestkij-disk-wd-purple-surveillance-wd85puru/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5045753": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/c9fb736ee65bed20/1-tb-zestkij-disk-wd-blue-wd10ezex/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5434319": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/2bde2b185db3ed20/4-tb-zestkij-disk-wd-red-plus-wd40efpx/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5436305": {
+    "values": {
+      "interface": "SATA",
+      "form_factor": "3.5",
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/3f4cc44e6f19ed20/6-tb-zestkij-disk-seagate-skyhawk-st6000vx009/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "storage"
+  },
+  "5083831": {
+    "values": {
+      "max_gpu_mm": 380.0,
+      "max_cooler_mm": 165.0,
+      "motherboard_formats": [
+        "E-ATX",
+        "Micro-ATX",
+        "Mini-ITX",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "drive_bays_35": 2.0,
+      "drive_bays_25": 7.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/7b9277cb5ffeed20/korpus-ardor-gaming-rare-m2-argb--cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5432001": {
+    "values": {
+      "max_gpu_mm": 420.0,
+      "max_cooler_mm": 175.0,
+      "motherboard_formats": [
+        "Micro-ATX",
+        "Mini-ITX",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "max_psu_mm": 190,
+      "drive_bays_35": 5.0,
+      "drive_bays_25": 8.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/5e35ffa8521ced20/korpus-montech-king-95-pro--belyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5408771": {
+    "values": {
+      "max_gpu_mm": 435.0,
+      "max_cooler_mm": 187.0,
+      "motherboard_formats": [
+        "E-ATX",
+        "Micro-ATX",
+        "Mini-ITX",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "max_psu_mm": 220,
+      "drive_bays_35": 4.0,
+      "drive_bays_25": 12.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/50196c11cf80ed20/korpus-lian-li-lancool-iii-g99lan3x10r-cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5437180": {
+    "values": {
+      "max_gpu_mm": 335.0,
+      "max_cooler_mm": 165.0,
+      "motherboard_formats": [
+        "Micro-ATX",
+        "Mini-ITX",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "max_psu_mm": 190,
+      "drive_bays_35": 1.0,
+      "drive_bays_25": 1.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/4cc7bf0f7716ed20/korpus-ardor-gaming-rare-m6--cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5055357": {
+    "values": {
+      "max_gpu_mm": 315.0,
+      "max_cooler_mm": 163.0,
+      "motherboard_formats": [
+        "Micro-ATX",
+        "Mini-ITX",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "max_psu_mm": 180,
+      "drive_bays_35": 2.0,
+      "drive_bays_25": 4.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/f1707d8a00b9ed20/korpus-zalman-n4-rev1--cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5083816": {
+    "values": {
+      "max_gpu_mm": 375.0,
+      "max_cooler_mm": 163.0,
+      "motherboard_formats": [
+        "Micro-ATX",
+        "Mini-ITX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "drive_bays_35": 2.0,
+      "drive_bays_25": 3.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/0d5faefd5ffaed20/korpus-ardor-gaming-rare-minicase-ms1--cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5431045": {
+    "values": {
+      "max_gpu_mm": 400.0,
+      "max_cooler_mm": 180.0,
+      "motherboard_formats": [
+        "E-ATX",
+        "Micro-ATX",
+        "Mini-ITX",
+        "SSI-CEB",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "max_psu_mm": 180,
+      "drive_bays_35": 2.0,
+      "drive_bays_25": 4.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/8093f2344bc6ed20/korpus-cougar-mx600-rgb-3857c900017-cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "5432000": {
+    "values": {
+      "max_gpu_mm": 420.0,
+      "max_cooler_mm": 175.0,
+      "motherboard_formats": [
+        "Micro-ATX",
+        "Mini-ITX",
+        "ATX"
+      ],
+      "psu_formats": [
+        "ATX"
+      ],
+      "max_psu_mm": 190,
+      "drive_bays_35": 5.0,
+      "drive_bays_25": 8.0,
+      "storage_form_factors": [
+        "3.5",
+        "2.5"
+      ],
+      "spec_sources": [
+        "https://www.dns-shop.ru/product/d84f485d521bed20/korpus-montech-king-95-pro--cernyj/"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {},
+    "category": "case"
+  },
+  "techbuild-extra-pn650d": {
+    "category": "psu",
+    "values": {
+      "power_w": 650,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Gold",
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN650D-ATX3.1-Direct-Power-Supply/2024/17960.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN650D-ATX3.1-Direct-Power-Supply/2024/17960.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {}
+  },
+  "techbuild-extra-pn750m": {
+    "category": "psu",
+    "values": {
+      "power_w": 750,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Gold",
+      "modular": true,
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN750M-ATX3.1-Modular-Power-Supply/2023/17877.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PN750M-ATX3.1-Modular-Power-Supply/2023/17877.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {}
+  },
+  "techbuild-extra-ak400": {
+    "category": "cooler",
+    "values": {
+      "height_mm": 155,
+      "tdp_w": 220,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler-1700-AM5/2021/15222.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler-1700-AM5/2021/15222.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155"
+      ]
+    }
+  },
+  "techbuild-extra-ag400": {
+    "category": "cooler",
+    "values": {
+      "height_mm": 150,
+      "tdp_w": 220,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1700-AM5/2022/15898.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1700-AM5/2022/15898.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155"
+      ]
+    }
+  },
+  "techbuild-extra-pk550d": {
+    "category": "psu",
+    "values": {
+      "power_w": 550,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Bronze",
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK550D-80-PLUS-Bronze-Power-Supply/2022/15621.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK550D-80-PLUS-Bronze-Power-Supply/2022/15621.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {}
+  },
+  "techbuild-extra-pk750d": {
+    "category": "psu",
+    "values": {
+      "power_w": 750,
+      "form_factor": "ATX",
+      "efficiency": "80 PLUS Bronze",
+      "source_url": "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK750D-80-PLUS-Bronze-Power-Supply/2022/15609.shtml",
+      "length_mm": 140,
+      "spec_sources": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK750D-80-PLUS-Bronze-Power-Supply/2022/15609.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {}
+  },
+  "techbuild-extra-ak500": {
+    "category": "cooler",
+    "values": {
+      "tdp_w": 240,
+      "height_mm": 158,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA2066",
+        "LGA2011-v3",
+        "LGA2011",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK500-High-Performance-CPU-Cooler/2022/16040.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK500-High-Performance-CPU-Cooler/2022/16040.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA2066",
+        "LGA2011-v3",
+        "LGA2011"
+      ]
+    }
+  },
+  "techbuild-extra-ak620": {
+    "category": "cooler",
+    "values": {
+      "tdp_w": 260,
+      "height_mm": 160,
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA2066",
+        "LGA2011-v3",
+        "LGA2011",
+        "LGA1851"
+      ],
+      "source_url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620-High-Performance-CPU-Cooler/2021/13067.shtml",
+      "mounting_note": "Для LGA1851 используйте актуальный комплект крепления производителя.",
+      "spec_sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK620-High-Performance-CPU-Cooler/2021/13067.shtml"
+      ],
+      "spec_data_revision": "2026.12.02.4"
+    },
+    "replaceIf": {
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1200",
+        "LGA1151",
+        "LGA1150",
+        "LGA1155",
+        "LGA2066",
+        "LGA2011-v3",
+        "LGA2011"
+      ]
+    }
+  }
+}
