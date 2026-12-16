@@ -4,7 +4,9 @@ import kotlinx.serialization.json.*
 import kotlin.math.ceil
 
 fun Product.s(key: String): String? = specs[key]?.let { if(it is JsonPrimitive) it.contentOrNull else null }?.takeIf { it.isNotBlank() }
-fun Product.n(key: String): Int? = s(key)?.toDoubleOrNull()?.takeIf { it>0 }?.toInt()
+private fun Product.physicalNumber(key: String): Double? = s(key)?.toDoubleOrNull()
+    ?.takeIf { it.isFinite() && it>0 && it<=Int.MAX_VALUE.toDouble() }
+fun Product.n(key: String): Int? = physicalNumber(key)?.toInt()?.takeIf { it>0 }
 fun Product.values(key: String): List<String> = when(val x=specs[key]) { is JsonArray -> x.mapNotNull { it.jsonPrimitive.contentOrNull }; is JsonPrimitive -> x.content.split(',').map { it.trim() }; else -> emptyList() }
 private fun norm(s: String) = s.uppercase().replace(" ","").replace("STANDARD-","").replace("MICRO-ATX","MATX").replace("MICROATX","MATX").replace("MINI-ITX","ITX")
 private fun familyName(value:String):String = norm(value.uppercase().trim()
@@ -42,7 +44,8 @@ fun validateBuild(products: List<Product>, rules: List<Rule> = emptyList()): Val
     }
     fun max(a:String,ak:String,b:String,bk:String,label:String) {
         val x=p[a]?:return; val y=p[b]?:return
-        val av=x.n(ak); val bv=y.n(bk)
+        // Keep sub-millimetre precision: 330.1 mm does not fit a 330 mm case.
+        val av=x.physicalNumber(ak); val bv=y.physicalNumber(bk)
         if(av==null || bv==null) warnings += "Не заполнены характеристики размера/мощности: ${slotNames[a]} и ${slotNames[b]}" else if(av>bv) conflict("$label ($av > $bv)",a,b)
     }
     equal("cpu","socket","motherboard","socket","Сокет процессора не подходит к материнской плате")
@@ -67,9 +70,13 @@ fun validateBuild(products: List<Product>, rules: List<Rule> = emptyList()): Val
         else if(interfaceName=="NVMe") { if(mb.n("m2_slots")==null) warnings += "Нет сведений о слотах M.2 платы"; fits("storage","m2_format","motherboard","m2_formats","Плата не поддерживает размер накопителя M.2") }
         else if(interfaceName=="SATA") { if(mb.n("sata_ports")==null) warnings += "Нет сведений о SATA портах платы" }
     }
-    val cpuW=p["cpu"]?.n("power_w"); val gpuW=p["gpu"]?.n("power_w")
-    val watts=if(cpuW!=null && gpuW!=null) cpuW+gpuW+75 else null
-    val recommended=watts?.let { maxOf(ceil(it*1.25/50).toInt()*50,p["gpu"]?.n("recommended_psu_w")?:0) }
+    val cpuW=p["cpu"]?.physicalNumber("power_w"); val gpuW=p["gpu"]?.physicalNumber("power_w")
+    // Round the estimate up, and check its range before converting the API's Int fields.
+    val watts=if(cpuW!=null && gpuW!=null) ceil(cpuW+gpuW+75)
+        .takeIf { it<=Int.MAX_VALUE.toDouble() }?.toInt() else null
+    val recommended=watts?.let { maxOf(ceil(it*1.25/50)*50,
+        ceil(p["gpu"]?.physicalNumber("recommended_psu_w")?:0.0)) }
+        ?.takeIf { it<=Int.MAX_VALUE.toDouble() }?.toInt()
     if(p["cpu"]!=null && p["gpu"]!=null && watts==null) warnings += "Энергопотребление нельзя полностью рассчитать: нет мощности CPU или GPU"
     if(p["psu"]!=null) {
         val psu=p.getValue("psu").n("power_w")
@@ -80,7 +87,15 @@ fun validateBuild(products: List<Product>, rules: List<Rule> = emptyList()): Val
         val a=p[r.leftCategory]?:continue; val b=p[r.rightCategory]?:continue
         val av=a.s(r.leftKey); val bv=b.s(r.rightKey)
         if(av==null || (bv==null && r.operator!="contains") || (r.operator=="contains" && b.values(r.rightKey).isEmpty())) { warnings += "Недостаточно данных для правила: ${r.name}"; continue }
-        val ok=when(r.operator) { "equal" -> norm(av)==norm(bv!!); "contains" -> b.values(r.rightKey).any { norm(it)==norm(av) }; "gte" -> (av.toDoubleOrNull()?.let { x -> bv?.toDoubleOrNull()?.let { x>=it } }) == true; "lte" -> (av.toDoubleOrNull()?.let { x -> bv?.toDoubleOrNull()?.let { x<=it } }) == true; else -> false }
+        val leftNumber=av.toDoubleOrNull()?.takeIf { it.isFinite() }
+        val rightNumber=bv?.toDoubleOrNull()?.takeIf { it.isFinite() }
+        val ok=when(r.operator) {
+            "equal" -> norm(av)==norm(bv!!)
+            "contains" -> b.values(r.rightKey).any { norm(it)==norm(av) }
+            "gte" -> leftNumber!=null && rightNumber!=null && leftNumber>=rightNumber
+            "lte" -> leftNumber!=null && rightNumber!=null && leftNumber<=rightNumber
+            else -> false
+        }
         if(!ok) conflict(r.name,r.leftCategory,r.rightCategory)
     }
     return Validation(errors.distinct(),warnings.distinct(),products.sumOf { it.price },watts,recommended,missing.isEmpty(),conflicts.toList())

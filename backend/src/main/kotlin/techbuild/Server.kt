@@ -32,13 +32,13 @@ fun ApplicationCall.entityId():Long = parameters["id"]?.toLongOrNull()?.takeIf {
 fun ApplicationCall.uid()=principal<JWTPrincipal>()!!.payload.subject.toLong()
 fun canonicalEmail(value:String):String { val email=value.trim().lowercase(); need(email.length<=254 && email.matches(Regex("[^\\s@]+@[^\\s@]+\\.[^\\s@]+")),message="Некорректный email"); return email }
 fun validPassword(s:String) { need(s.length>=10 && s.toByteArray().size<=72,message="Пароль: от 10 символов до 72 байт") }
-class LoginLimiter {
+class LoginLimiter(private val maxAttempts:Int=12) {
     private val windows=ConcurrentHashMap<String,Pair<Long,Int>>()
     @Synchronized fun check(key:String) {
         val now=System.currentTimeMillis(); if(windows.size>10000) windows.entries.removeIf { now-it.value.first>60000 }
         need(windows.size<12000 || windows.containsKey(key),429,"Слишком много запросов, повторите позже")
         val old=windows[key]; val next=if(old==null || now-old.first>60000) now to 1 else old.first to old.second+1
-        windows[key]=next; need(next.second<=12,429,"Слишком много попыток. Повторите через минуту")
+        windows[key]=next; need(next.second<=maxAttempts,429,"Слишком много попыток. Повторите через минуту")
     }
 }
 fun main() {
@@ -62,8 +62,12 @@ fun main() {
     Runtime.getRuntime().addShutdownHook(Thread { store.close() })
     embeddedServer(Netty,port=System.getenv("PORT")?.toIntOrNull()?:8080,host="0.0.0.0") { module(store,secret) }.start(wait=true)
 }
-fun Application.module(store:Store,secret:String) {
-    val algorithm=Algorithm.HMAC256(secret); val limiter=LoginLimiter()
+fun Application.module(store:Store,secret:String,keys:TokenKeys=TokenKeys.environment(secret),publicOrigin:String=System.getenv("PUBLIC_ORIGIN")?.takeIf { it.isNotBlank() }?:"https://localhost:8443") {
+    val sessions=Sessions(keys);val limiter=LoginLimiter();val refreshLimiter=LoginLimiter(120)
+    require(java.net.URI(publicOrigin).let { it.scheme=="https" && !it.host.isNullOrBlank() && it.userInfo==null && it.rawQuery==null && it.rawFragment==null && it.path.isNullOrEmpty() }) { "PUBLIC_ORIGIN must be an HTTPS origin without a trailing slash" }
+    suspend fun ApplicationCall.respondSession(issued:IssuedSession,status:HttpStatusCode=HttpStatusCode.OK) {
+        refreshCookie(issued.refresh,issued.remaining);response.header(HttpHeaders.CacheControl,"no-store");respond(status,issued.session)
+    }
     install(ContentNegotiation) { json(wire) }
     install(CallLogging)
     install(StatusPages) {
@@ -79,7 +83,7 @@ fun Application.module(store:Store,secret:String) {
     }
     install(Authentication) { jwt("jwt") {
         realm="TechBuild"
-        verifier(JWT.require(algorithm).withIssuer("techbuild").withAudience("techbuild-web").build())
+        verifier(keys.verifier)
         validate { credential ->
             val id=credential.payload.subject?.toLongOrNull()
             val version=credential.payload.getClaim("v").asInt()
@@ -87,9 +91,14 @@ fun Application.module(store:Store,secret:String) {
         }
         challenge { _,_ -> call.respond(HttpStatusCode.Unauthorized,ErrorMessage("Войдите в аккаунт")) }
     } }
-    fun issue(row:ResultRow):Session = Session(JWT.create().withIssuer("techbuild").withAudience("techbuild-web").withSubject(row[Users.id].toString()).withClaim("v",row[Users.version]).withExpiresAt(Date.from(Instant.now().plusSeconds(28800))).sign(algorithm),row.user())
     suspend fun ApplicationCall.admin():Long { val id=uid(); need(store.io { Users.selectAll().where { Users.id eq id }.single()[Users.role]=="admin" },403,"Требуются права администратора"); return id }
     routing {
+        install(createRouteScopedPlugin("RequestProtection") {
+            onCall { call ->
+                if(call.request.httpMethod in listOf(HttpMethod.Post,HttpMethod.Put,HttpMethod.Delete,HttpMethod.Patch)) call.checkCsrf(publicOrigin)
+                if(call.request.path().startsWith("/api/")) call.response.header(HttpHeaders.CacheControl,"no-store")
+            }
+        })
         get("/api/health") { store.io { exec("SELECT 1") {} }; call.respond(Health("ok")) }
         post("/api/auth/register") {
             limiter.check(call.request.headers["X-Real-IP"]?:call.request.local.remoteHost)
@@ -102,17 +111,40 @@ fun Application.module(store:Store,secret:String) {
                     it[userId]=id;it[acceptedAt]=Instant.now().toString();it[consentVersion]=CONSENT_VERSION;it[privacyVersion]=PRIVACY_VERSION
                     it[consentText]=personalDataConsentText;it[privacyText]=privacyPolicyText
                 }
-                issue(Users.selectAll().where { Users.id eq id }.single()) }
-            call.respond(HttpStatusCode.Created,session)
+                securityAudit(id,"auth.register.success");sessions.issue(Users.selectAll().where { Users.id eq id }.single()) }
+            call.respondSession(session,HttpStatusCode.Created)
         }
         post("/api/auth/login") {
-            limiter.check(call.request.headers["X-Real-IP"]?:call.request.local.remoteHost)
-            val input=call.receive<Credentials>(); val email=canonicalEmail(input.email)
-            val row=store.io { Users.selectAll().where { Users.email eq email }.singleOrNull() }
-            val dummy="\$2a\$12\$R9h/cIPz0gi.URNNX3kh2OPST9/PgBkqquzi.Ss7KIUgO2t0jWMUW"
-            val valid=withContext(Dispatchers.Default) { input.password.toByteArray().size<=72 && BCrypt.checkpw(input.password,row?.get(Users.password)?:dummy) }
-            need(valid && row!=null && row[Users.active],401,"Неверный email или пароль")
-            call.respond(issue(row!!))
+            try {
+                limiter.check(call.request.headers["X-Real-IP"]?:call.request.local.remoteHost)
+                val input=call.receive<Credentials>();val email=canonicalEmail(input.email)
+                val row=store.io { Users.selectAll().where { Users.email eq email }.singleOrNull() }
+                val dummy="\$2a\$12\$R9h/cIPz0gi.URNNX3kh2OPST9/PgBkqquzi.Ss7KIUgO2t0jWMUW"
+                val valid=withContext(Dispatchers.Default) { input.password.toByteArray().size<=72 && BCrypt.checkpw(input.password,row?.get(Users.password)?:dummy) }
+                need(valid && row!=null && row[Users.active],401,"Неверный email или пароль")
+                val issued=store.io {
+                    val current=Users.selectAll().where { Users.id eq row!![Users.id] }.forUpdate().singleOrNull()
+                    need(current!=null && current[Users.active] && current[Users.password]==row!![Users.password],401,"Неверный email или пароль")
+                    securityAudit(current!![Users.id],"auth.login.success");sessions.issue(current)
+                }
+                call.respondSession(issued)
+            } catch(e:ApiFailure) {
+                store.io { securityAudit(null,if(e.code==429)"auth.login.limited" else "auth.login.failed") };throw e
+            } catch(e:BadRequestException) {
+                store.io { securityAudit(null,"auth.login.malformed") };throw e
+            } catch(e:kotlinx.serialization.SerializationException) {
+                store.io { securityAudit(null,"auth.login.malformed") };throw e
+            }
+        }
+        post("/api/auth/refresh") {
+            val raw=call.request.cookies[REFRESH_COOKIE]?:""
+            if(raw.isNotBlank()) refreshLimiter.check(call.request.headers["X-Real-IP"]?:call.request.local.remoteHost)
+            val issued=store.io { sessions.rotate(raw)?.also { securityAudit(it.session.user.id,"auth.refresh.success") } }
+            if(issued==null) {
+                call.refreshCookie("",0);if(raw.isNotBlank())store.io { securityAudit(null,"auth.refresh.failed") }
+                throw ApiFailure(401,"Сессия завершилась. Войдите снова")
+            }
+            call.respondSession(issued)
         }
         get("/api/categories") { call.respond(store.io { Categories.selectAll().map { Category(it[Categories.id],it[Categories.name]) } }) }
         get("/api/products") {
@@ -121,7 +153,7 @@ fun Application.module(store:Store,secret:String) {
             val adminView=q["admin"]=="true"
             if(adminView) { // Public routes do not trust a role flag; independently verify the JWT and current account.
                 val token=call.request.headers[HttpHeaders.Authorization]?.removePrefix("Bearer ")?:throw ApiFailure(401,"Войдите")
-                val jwt=try { JWT.require(algorithm).withIssuer("techbuild").withAudience("techbuild-web").build().verify(token) } catch(_:Exception) { throw ApiFailure(401,"Войдите") }
+                val jwt=try { keys.verify(token) } catch(_:Exception) { throw ApiFailure(401,"Войдите") }
                 need(store.io { Users.selectAll().where { Users.id eq (jwt.subject.toLongOrNull()?:0) }.singleOrNull()?.let { it[Users.active] && it[Users.role]=="admin" && it[Users.version]==jwt.getClaim("v").asInt() } == true },403,"Требуются права администратора")
             }
             val result=store.io {
@@ -160,9 +192,26 @@ fun Application.module(store:Store,secret:String) {
                 val input=call.receive<UserEdit>(); val email=canonicalEmail(input.email); need(input.name.trim().length in 1..120,message="Укажите имя")
                 if(input.password.isNotBlank()) validPassword(input.password)
                 val hash=if(input.password.isNotBlank()) withContext(Dispatchers.Default) { BCrypt.hashpw(input.password,BCrypt.gensalt(12)) } else null
-                call.respond(store.io { val id=call.uid(); Users.update({Users.id eq id}) { it[Users.email]=email; it[name]=input.name.trim(); if(hash!=null) { it[password]=hash; with(SqlExpressionBuilder) { it[version]=version+1 } } }; issue(Users.selectAll().where { Users.id eq id }.single()) })
+                val issued=store.io {
+                    val id=call.uid();val previous=Users.selectAll().where { Users.id eq id }.forUpdate().single()
+                    if(hash!=null || email!=previous[Users.email]) {
+                        need(input.currentPassword.toByteArray().size<=72 && BCrypt.checkpw(input.currentPassword,previous[Users.password]),403,"Для смены email или пароля укажите текущий пароль")
+                        sessions.revoke(id)
+                    }
+                    Users.update({Users.id eq id}) { it[Users.email]=email;it[name]=input.name.trim();if(hash!=null)it[password]=hash }
+                    securityAudit(id,"account.updated")
+                    sessions.issue(Users.selectAll().where { Users.id eq id }.single())
+                };call.respondSession(issued)
             }
-            post("/api/auth/logout") { store.io { Users.update({Users.id eq call.uid()}) { with(SqlExpressionBuilder) { it[version]=version+1 } } }; call.respond(Health("ok")) }
+            delete("/api/me") {
+                limiter.check("delete:"+call.uid())
+                val input=call.receive<DeleteAccount>();store.io { eraseAccount(call.uid(),input) }
+                call.refreshCookie("",0);call.respond(Health("ok"))
+            }
+            post("/api/auth/logout") {
+                store.io { lockUser(call.uid());sessions.revoke(call.uid());securityAudit(call.uid(),"auth.logout") }
+                call.refreshCookie("",0);call.respond(Health("ok"))
+            }
             get("/api/builds") { call.respond(store.io { Builds.selectAll().where { Builds.userId eq call.uid() }.orderBy(Builds.id,SortOrder.DESC).map { getBuild(it[Builds.id],call.uid()) } }) }
             post("/api/builds") { val input=call.receive<BuildInput>(); call.respond(HttpStatusCode.Created,store.io { saveBuild(call.uid(),input) }) }
             put("/api/builds/{id}") { val input=call.receive<BuildInput>(); val id=call.entityId(); call.respond(store.io { saveBuild(call.uid(),input,id) }) }
@@ -194,6 +243,10 @@ fun Application.module(store:Store,secret:String) {
                 post("/templates") { val actor=call.admin(); val input=call.receive<TemplateInput>(); call.respond(store.io { saveTemplate(input).also { audit(actor,"template.create",it.id) } }) }
                 put("/templates/{id}") { val actor=call.admin(); val id=call.entityId(); val input=call.receive<TemplateInput>(); call.respond(store.io { saveTemplate(input,id).also { audit(actor,"template.update",it.id) } }) }
                 delete("/templates/{id}") { val actor=call.admin(); val id=call.entityId(); store.io { Templates.deleteWhere { Templates.id eq id }; audit(actor,"template.delete",id) }; call.respond(Health("ok")) }
+                get("/audit") {
+                    call.admin();val page=(call.request.queryParameters["page"]?.toIntOrNull()?:1).coerceIn(1,100000)
+                    call.respond(store.io { Audit.selectAll().orderBy(Audit.id,SortOrder.DESC).limit(100).offset((page-1L)*100).map { AuditEvent(it[Audit.id],it[Audit.actorId],it[Audit.action],it[Audit.target],it[Audit.createdAt]) } })
+                }
                 get("/rules") { call.admin(); call.respond(store.io { rules() }) }
                 post("/rules") { val actor=call.admin(); val r=call.receive<Rule>(); call.respond(store.io { saveRule(r).also { audit(actor,"rule.create",it.id) } }) }
                 put("/rules/{id}") { val actor=call.admin(); val id=call.entityId(); val r=call.receive<Rule>(); call.respond(store.io { saveRule(r.copy(id=id)).also { audit(actor,"rule.update",it.id) } }) }

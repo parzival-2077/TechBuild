@@ -39,7 +39,7 @@ fun changeCart(user:Long,input:CartChange) {
 }
 fun order(row:ResultRow):Order {
     val id=row[Orders.id]
-    return Order(id,row[Orders.userId],row[Orders.status],row[Orders.total],row[Orders.recipient],row[Orders.phone],row[Orders.address],row[Orders.note],row[Orders.createdAt],OrderItems.selectAll().where { OrderItems.orderId eq id }.map { OrderItem(it[OrderItems.productId],it[OrderItems.name],it[OrderItems.price],it[OrderItems.quantity]) })
+    return Order(id,row[Orders.userId]?:0L,row[Orders.status],row[Orders.total],row[Orders.recipient],row[Orders.phone],row[Orders.address],row[Orders.note],row[Orders.createdAt],OrderItems.selectAll().where { OrderItems.orderId eq id }.map { OrderItem(it[OrderItems.productId],it[OrderItems.name],it[OrderItems.price],it[OrderItems.quantity]) })
 }
 fun checkout(user:Long,input:Checkout):Order {
     need(input.recipient.isNotBlank() && input.recipient.length<=120 && input.address.trim().length in 5..500 && input.note.length<=1000 && input.phone.matches(Regex("[+0-9() \\-]{7,30}")) && input.requestId.matches(Regex("[A-Za-z0-9-]{8,80}")),message="Проверьте получателя, телефон и адрес")

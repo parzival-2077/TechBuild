@@ -19,17 +19,20 @@ import kotlin.random.Random
         Title("Проверка сохранённого входа")
         Text("Сессия сохранена, но сервер пока не ответил. Повторите проверку, когда соединение восстановится.")
         AppButton(enabled=!busy,onClick={act { Api.restoreSession() }}) { Text("Повторить проверку") }
-        AppTextButton(enabled=!busy,onClick={Api.token="";State.user=null;State.sessionRestoreFailed=false}) { Text("Войти в другой аккаунт") }
+        AppTextButton(enabled=!busy,onClick={Api.clear()}) { Text("Войти в другой аккаунт") }
         return
     }
     var email by remember(State.user?.id) { mutableStateOf(State.user?.email?:"") }; var name by remember(State.user?.id) { mutableStateOf(State.user?.name?:"") }; var password by remember { mutableStateOf("") }; var register by remember { mutableStateOf(false) }
+    var currentPassword by remember { mutableStateOf("") }
+    var deleting by remember { mutableStateOf(false) }
     var consentAccepted by remember(register,State.user?.id) { mutableStateOf(false) }
     Title(if(State.user==null)"Добро пожаловать" else "Мой профиль")
     Column(Modifier.widthIn(max=480.dp),verticalArrangement=Arrangement.spacedBy(16.dp)) {
         if(State.user==null) Select("Действие",if(register)"register" else "login",listOf("login" to "Войти","register" to "Зарегистрироваться")) { register=it=="register" }
         Input("Email",email,{email=it}); if(register||State.user!=null) Input("Имя",name,{name=it})
         OutlinedTextField(value=password,onValueChange={password=it},label={Text(if(State.user==null)"Пароль" else "Новый пароль (необязательно)")},visualTransformation=PasswordVisualTransformation(),singleLine=true,modifier=Modifier.fillMaxWidth())
-        Text("Пароль от 10 символов. Вход сохраняется после обновления страницы до завершения сессии (до 8 часов).",style=MaterialTheme.typography.bodySmall)
+        if(State.user!=null) OutlinedTextField(value=currentPassword,onValueChange={currentPassword=it},label={Text("Текущий пароль для смены email или пароля")},visualTransformation=PasswordVisualTransformation(),singleLine=true,modifier=Modifier.fillMaxWidth())
+        Text("Пароль от 10 символов. Вход сохраняется до 30 дней. Выход завершает все сеансы.",style=MaterialTheme.typography.bodySmall)
         PrivacyDocuments()
         if(State.user==null && register) {
             Row(Modifier.fillMaxWidth().toggleable(value=consentAccepted,role=Role.Checkbox,onValueChange={consentAccepted=it}),verticalAlignment=Alignment.CenterVertically) {
@@ -40,10 +43,25 @@ import kotlin.random.Random
             Text("Согласие относится к отдельному документу выше. Без него создать аккаунт нельзя.",style=MaterialTheme.typography.bodySmall)
         }
         AppButton(enabled=!busy && (State.user!=null || !register || consentAccepted),onClick={act {
-            val result:Session=if(State.user==null) Api.send(if(register)"/auth/register" else "/auth/login",Credentials(email,password,name,personalDataConsent=register && consentAccepted,consentVersion=if(register)CONSENT_VERSION else "",privacyVersion=if(register)PRIVACY_VERSION else "")) else Api.send("/me",UserEdit(email,name,password=password),HttpMethod.Put)
-            if(State.user?.id!=result.user.id) State.buildId=null;Api.token=result.token;State.user=result.user;State.sessionRestoreFailed=false;password="";State.notice=if(register)"Аккаунт создан" else "Данные сохранены"
+            val result:Session=if(State.user==null) Api.send(if(register)"/auth/register" else "/auth/login",Credentials(email,password,name,personalDataConsent=register && consentAccepted,consentVersion=if(register)CONSENT_VERSION else "",privacyVersion=if(register)PRIVACY_VERSION else "")) else Api.send("/me",UserEdit(email,name,password=password,currentPassword=currentPassword),HttpMethod.Put)
+            if(State.user?.id!=result.user.id) State.buildId=null;Api.accept(result);password="";currentPassword="";State.notice=if(register)"Аккаунт создан" else "Данные сохранены"
         }}) { Text(if(State.user==null)if(register)"Создать аккаунт" else "Войти" else "Сохранить профиль") }
-        if(State.user!=null) AppOutlinedButton(enabled=!busy,onClick={act { Api.request<Health>("/auth/logout",HttpMethod.Post); Api.token="";State.user=null;State.page="Профиль";State.notice="Вы вышли из аккаунта" }}) { Text("Выйти из всех сеансов") }
+        if(State.user!=null) AppOutlinedButton(enabled=!busy,onClick={act { Api.request<Health>("/auth/logout",HttpMethod.Post); Api.clear();State.page="Профиль";State.notice="Вы вышли из аккаунта" }}) { Text("Выйти из всех сеансов") }
+        if(State.user!=null) AppTextButton(enabled=!busy,onClick={deleting=true}) { Text("Удалить аккаунт",color=MaterialTheme.colorScheme.error) }
+    }
+    if(deleting) {
+        var deletePassword by remember { mutableStateOf("") }
+        var confirmation by remember { mutableStateOf("") }
+        AlertDialog(onDismissRequest={if(!busy)deleting=false},title={Text("Удалить аккаунт навсегда?")},text={
+            Column(verticalArrangement=Arrangement.spacedBy(12.dp)) {
+                Text("Профиль, согласие, корзина и сборки будут удалены. Новые заказы и заказы в обработке будут отменены. Контакты во всех заказах будут удалены, история покупок станет недоступна. Восстановить аккаунт нельзя.")
+                OutlinedTextField(value=deletePassword,onValueChange={deletePassword=it},label={Text("Текущий пароль")},visualTransformation=PasswordVisualTransformation(),singleLine=true)
+                Input("Введите УДАЛИТЬ",confirmation,{confirmation=it})
+            }
+        },confirmButton={AppButton(enabled=!busy && confirmation=="УДАЛИТЬ" && deletePassword.isNotBlank(),onClick={act {
+            Api.send<DeleteAccount,Health>("/me",DeleteAccount(deletePassword,confirmation),HttpMethod.Delete)
+            Api.clear();password="";currentPassword="";deleting=false;State.page="Профиль";State.notice="Аккаунт и персональные данные удалены"
+        }}) { Text("Удалить навсегда") }},dismissButton={AppTextButton(enabled=!busy,onClick={deleting=false}) { Text("Отмена") }})
     }
 }
 val statusNames=mapOf("new" to "Новый","processing" to "В обработке","shipped" to "Отправлен","completed" to "Завершён","cancelled" to "Отменён")

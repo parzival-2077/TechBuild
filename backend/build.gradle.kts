@@ -21,4 +21,12 @@ dependencies {
     testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.10.1")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:1.10.1")
 }
-tasks.test { useJUnitPlatform() }
+tasks.test { useJUnitPlatform { excludeTags("integration") } }
+tasks.register<Test>("securityIntegrationTest") {
+    description="Security HTTP/DB checks against an isolated PostgreSQL database"
+    group="verification"
+    testClassesDirs=sourceSets.test.get().output.classesDirs
+    classpath=sourceSets.test.get().runtimeClasspath
+    useJUnitPlatform { includeTags("integration") }
+    doFirst { require(!System.getenv("TEST_DB_URL").isNullOrBlank()) { "Set TEST_DB_URL to a separate disposable PostgreSQL database" } }
+}

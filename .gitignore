@@ -5,3 +5,6 @@ kotlin-js-store/
 .env
 backups/
 *.log
+
+tls/
+.env.key-backup-*

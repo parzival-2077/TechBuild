@@ -14,8 +14,8 @@ import kotlinx.serialization.json.*
 @Composable fun AdminPage(busy:Boolean,act:(suspend ()->Unit)->Unit) {
     var tab by remember { mutableStateOf("Товары") }
     Title("Управление магазином")
-    Select("Раздел",tab,listOf("Товары","Заказы","Пользователи","Готовые сборки","Правила","Категории","Импорт").map { it to it }) { tab=it }
-    when(tab) { "Товары"->AdminProducts(busy,act);"Заказы"->AdminOrders(busy,act);"Пользователи"->AdminUsers(busy,act);"Готовые сборки"->AdminTemplates(busy,act);"Правила"->AdminRules(busy,act);"Категории"->AdminCategories(busy,act);else->AdminImport(busy,act) }
+    Select("Раздел",tab,listOf("Товары","Заказы","Пользователи","Готовые сборки","Правила","Категории","Журнал безопасности","Импорт").map { it to it }) { tab=it }
+    when(tab) { "Товары"->AdminProducts(busy,act);"Заказы"->AdminOrders(busy,act);"Пользователи"->AdminUsers(busy,act);"Готовые сборки"->AdminTemplates(busy,act);"Правила"->AdminRules(busy,act);"Категории"->AdminCategories(busy,act);"Журнал безопасности"->AdminAudit(busy,act);else->AdminImport(busy,act) }
 }
 @Composable fun AdminProducts(busy:Boolean,act:(suspend ()->Unit)->Unit) {
     var result by remember { mutableStateOf<ProductPage?>(null) }; var page by remember { mutableIntStateOf(1) }; var search by remember { mutableStateOf("") }; var edited by remember { mutableStateOf<Product?>(null) }
@@ -92,4 +92,19 @@ external fun chooseJson(callback:(String)->Unit)
     Text(if(json.isBlank())"Файл не выбран" else "Готово к импорту: ${json.length} символов")
     AppButton(enabled=!busy && json.isNotBlank(),onClick={act { result=Api.request("/admin/import",HttpMethod.Post,json);json="" }}) { Text("Импортировать") }
     result?.let { Text("Добавлено ${it.inserted}, обновлено ${it.updated}");it.warnings.forEach { warning -> Text(warning) } }
+}
+
+@Composable fun AdminAudit(busy:Boolean,act:(suspend ()->Unit)->Unit) {
+    var events by remember { mutableStateOf<List<AuditEvent>>(emptyList()) }
+    var page by remember { mutableIntStateOf(1) }
+    suspend fun load() { events=Api.request("/admin/audit?page=$page") }
+    LaunchedEffect(page) { act { load() } }
+    AppOutlinedButton(enabled=!busy,onClick={act { load() }}) { Text("Обновить журнал") }
+    Text("Входы, отказы, ограничения попыток, обновление и отзыв сессий, удаление аккаунтов и действия администраторов.")
+    events.forEach { event->OutlinedCard(Modifier.fillMaxWidth()) { Column(Modifier.padding(12.dp)) {
+        Text(event.action,style=MaterialTheme.typography.titleMedium)
+        Text("${event.createdAt} · пользователь ${event.actorId?.toString()?:"—"}")
+        Text(event.target)
+    } } }
+    Pagination(page,busy=busy,hasNext=events.size==100) { page=it }
 }

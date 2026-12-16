@@ -21,4 +21,6 @@ if password!=getpass.getpass('Повторите пароль: '):
 body=f"DB_PASSWORD={secrets.token_urlsafe(32)}\nJWT_SECRET={secrets.token_urlsafe(48)}\nADMIN_EMAIL={email}\nADMIN_PASSWORD='{password}'\nWEB_PORT=8085\n"
 fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
 with os.fdopen(fd,'w') as f:f.write(body)
+import subprocess
+subprocess.run(['python3',str(root/'tools/configure_tls.py')],check=True)
 print('Настройки созданы. Запуск: docker compose up --build -d --wait')

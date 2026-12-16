@@ -18,5 +18,5 @@ ENTRYPOINT ["/app/bin/backend"]
 
 FROM nginx:1.28-alpine AS web
 COPY --from=build /src/frontend/build/dist/wasmJs/productionExecutable/ /usr/share/nginx/html/
-COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
-EXPOSE 80
+COPY docker/nginx.conf /etc/nginx/templates/default.conf.template
+EXPOSE 80 443

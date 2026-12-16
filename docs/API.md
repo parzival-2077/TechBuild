@@ -101,4 +101,22 @@ TemplateInput: name, purpose, description, productIds, published. Rule: id?, nam
 
 ## Согласие при регистрации
 
-POST /api/auth/register дополнительно требует personalDataConsent=true, consentVersion="2026-12-03.1", privacyVersion="2026-12-03.1". Отсутствие явного согласия либо устаревшие версии дают 400 до создания пользователя. POST /api/auth/login этих полей не требует. Документы — в shared Legal.kt. V4 сохраняет снимки документов и серверное время принятия в personal_data_consents в транзакции регистрации.
+POST /api/auth/register дополнительно требует personalDataConsent=true, consentVersion="2026-12-17.1", privacyVersion="2026-12-17.1". Отсутствие явного согласия либо устаревшие версии дают 400 до создания пользователя. POST /api/auth/login этих полей не требует. Документы — в shared Legal.kt. V4 сохраняет снимки документов и серверное время принятия в personal_data_consents в транзакции регистрации.
+
+## Сессии и защита запросов (2026.12.17.1)
+
+Все POST, PUT, PATCH, DELETE требуют `X-TechBuild-CSRF: 1`. При наличии Origin он должен в точности совпадать с PUBLIC_ORIGIN, по умолчанию https://localhost:8443. Cross-site Fetch Metadata отклоняется. CORS для сторонних сайтов не включён.
+
+Регистрация, вход и PUT /me возвращают Session и устанавливают `__Secure-techbuild_refresh`: HttpOnly, Secure, SameSite=Strict, Path=/api/auth, срок до 30 дней. Access JWT действует 15 минут. GET-запросы к данным по-прежнему проверяют Bearer JWT, а не cookie.
+
+| Метод | Путь | Поведение |
+| --- | --- | --- |
+| POST | /auth/refresh | Использует refresh cookie, возвращает Session и заменяет cookie. Старый refresh становится использованным. Повторное предъявление отзывает все сеансы аккаунта и возвращает 401. |
+| POST | /auth/logout | Требует JWT, отзывает все access/refresh сеансы аккаунта и очищает cookie. |
+| PUT | /me | UserEdit: currentPassword дополнительно обязателен при смене email или password. При этих изменениях прежние сеансы отзываются. |
+| DELETE | /me | Требует JWT и DeleteAccount: password и confirmation="УДАЛИТЬ". Удаляет профиль, согласия, корзину, сборки и сессии, стирает контакты в заказах. |
+| GET | /admin/audit?page=1 | Только администратор. До 100 AuditEvent на страницу: id, actorId?, action, target, createdAt. |
+
+При удалении новые заказы и заказы в обработке отменяются с возвратом остатка, отправленные и завершённые сохраняют статус. Заказы и их позиции сохраняются без связи с пользователем и без контактов. Самоудаление администратора возвращает 409: сначала другой администратор должен сменить его роль на покупателя. Обработка удаления транзакционная; неверный пароль или подтверждение не изменяют данные.
+
+Лимит refresh — 120 в минуту на адрес при наличии cookie; вход/регистрация — 12 в минуту. Ответы API отправляются с Cache-Control: no-store. Журнал не содержит пароли, JWT, refresh-токены, email и адреса доставки.

@@ -5,3 +5,7 @@
 .env
 backups
 .git
+
+tls
+.env.*
+**/__pycache__

@@ -90,7 +90,7 @@ import kotlinx.coroutines.delay
                 AppOutlinedButton(enabled=!busy && State.selected.isNotEmpty() && State.selected.all { it.price>0 } && State.check?.errors?.isEmpty()==true,onClick={if(State.user==null)State.page="Профиль" else act {
                     Api.send<CheckInput,List<CartItem>>("/cart/build",CheckInput(ids));State.page="Корзина и заказы"
                 }}) { ActionLabel("В корзину","cart") }
-                if(State.buildId!=null) AppOutlinedButton(onClick={downloadPdf("/api/builds/${State.buildId}/pdf",Api.token)}) { Text("Скачать PDF") }
+                if(State.buildId!=null) AppOutlinedButton(onClick={act { if(Api.refreshSession())downloadPdf("/api/builds/${State.buildId}/pdf",Api.token) }}) { Text("Скачать PDF") }
                 Confirm("Начать новую сборку") { State.openBuild(emptyList(),"Мой компьютер") }
             } }
         }
@@ -146,7 +146,7 @@ import kotlinx.coroutines.delay
         Text(b.name,style=MaterialTheme.typography.titleLarge); CheckView(b.validation)
         FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
             AppFilterChip(selected=b.id in compared,onClick={compared=if(b.id in compared)compared-b.id else if(compared.size<3)compared+b.id else compared},label={Text("Сравнить")})
-            AppTextButton(onClick={State.openBuild(b.products,b.name,b.id)}) { Text("Открыть") }; AppTextButton(onClick={downloadPdf("/api/builds/${b.id}/pdf",Api.token)}) { Text("PDF") }
+            AppTextButton(onClick={State.openBuild(b.products,b.name,b.id)}) { Text("Открыть") }; AppTextButton(onClick={act { if(Api.refreshSession())downloadPdf("/api/builds/${b.id}/pdf",Api.token) }}) { Text("PDF") }
             Confirm("Удалить сборку") { act { Api.request<Health>("/builds/${b.id}",HttpMethod.Delete);load();compared=compared-b.id } }
         }
     } } }

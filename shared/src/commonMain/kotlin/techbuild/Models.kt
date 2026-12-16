@@ -3,7 +3,7 @@ package techbuild
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.*
 
-const val APP_VERSION = "2026.12.03.1"
+const val APP_VERSION = "2026.12.17.1"
 
 val wire = Json { ignoreUnknownKeys = true; encodeDefaults = true }
 @Serializable data class ErrorMessage(val message: String)
@@ -12,8 +12,10 @@ val wire = Json { ignoreUnknownKeys = true; encodeDefaults = true }
 @Serializable data class ProductPage(val items: List<Product>, val total: Long, val page: Int, val pages: Int)
 @Serializable data class Credentials(val email: String, val password: String, val name: String = "", val personalDataConsent:Boolean=false, val consentVersion:String="", val privacyVersion:String="")
 @Serializable data class User(val id: Long, val email: String, val name: String, val role: String = "customer", val active: Boolean = true)
-@Serializable data class UserEdit(val email: String, val name: String, val role: String = "customer", val active: Boolean = true, val password: String = "")
+@Serializable data class UserEdit(val email: String, val name: String, val role: String = "customer", val active: Boolean = true, val password: String = "", val currentPassword: String = "")
 @Serializable data class Session(val token: String, val user: User)
+@Serializable data class DeleteAccount(val password:String, val confirmation:String)
+@Serializable data class AuditEvent(val id:Long, val actorId:Long?, val action:String, val target:String, val createdAt:String)
 @Serializable data class BuildInput(val name: String, val productIds: List<Long>)
 @Serializable data class Build(val id: Long, val name: String, val products: List<Product>, val validation: Validation)
 @Serializable data class CheckInput(val productIds: List<Long>)

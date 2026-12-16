@@ -18,6 +18,11 @@ object PersonalDataConsents : Table("personal_data_consents") {
     val consentVersion=varchar("consent_version",40);val privacyVersion=varchar("privacy_version",40)
     val consentText=text("consent_text");val privacyText=text("privacy_text")
 }
+object RefreshSessions : Table("refresh_sessions") {
+    val tokenHash=varchar("token_hash",64); val userId=long("user_id"); val family=varchar("family",36)
+    val version=integer("token_version"); val expiresAt=long("expires_at"); val used=bool("used")
+    override val primaryKey=PrimaryKey(tokenHash)
+}
 object Categories : Table("categories") { val id = varchar("id",40); val name = varchar("name",100); override val primaryKey = PrimaryKey(id) }
 object Products : Table("products") {
     val id = long("id").autoIncrement(); val category = varchar("category",40); val name = varchar("name",300); val brand = varchar("brand",120)
@@ -29,7 +34,7 @@ object Builds : Table("builds") { val id=long("id").autoIncrement(); val userId=
 object BuildItems : Table("build_items") { val buildId=long("build_id"); val productId=long("product_id"); override val primaryKey=PrimaryKey(buildId,productId) }
 object Cart : Table("cart_items") { val userId=long("user_id"); val productId=long("product_id"); val quantity=integer("quantity"); override val primaryKey=PrimaryKey(userId,productId) }
 object Orders : Table("orders") {
-    val id=long("id").autoIncrement(); val userId=long("user_id"); val status=varchar("status",20); val total=long("total")
+    val id=long("id").autoIncrement(); val userId=long("user_id").nullable(); val status=varchar("status",20); val total=long("total")
     val recipient=varchar("recipient",120); val phone=varchar("phone",30); val address=varchar("address",500); val note=varchar("note",1000)
     val createdAt=varchar("created_at",40); val requestId=varchar("request_id",80); override val primaryKey=PrimaryKey(id)
 }
@@ -40,7 +45,7 @@ object Rules : Table("compatibility_rules") {
     val id=long("id").autoIncrement(); val name=varchar("name",200); val leftCategory=varchar("left_category",40); val leftKey=varchar("left_key",100)
     val rightCategory=varchar("right_category",40); val rightKey=varchar("right_key",100); val operator=varchar("operator",20); val enabled=bool("enabled"); override val primaryKey=PrimaryKey(id)
 }
-object Audit : Table("audit_log") { val actorId=long("actor_id").nullable(); val action=varchar("action",100); val target=varchar("target",100); val createdAt=varchar("created_at",40) }
+object Audit : Table("audit_log") { val id=long("id").autoIncrement(); val actorId=long("actor_id").nullable(); val action=varchar("action",100); val target=varchar("target",100); val createdAt=varchar("created_at",40) }
 class Store(url: String, username: String, password: String) : AutoCloseable {
     val pool = HikariDataSource(HikariConfig().apply { jdbcUrl=url; this.username=username; this.password=password; maximumPoolSize=16; minimumIdle=2; connectionTimeout=5000; transactionIsolation="TRANSACTION_READ_COMMITTED" })
     val db: Database

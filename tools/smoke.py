@@ -8,11 +8,15 @@ import time
 import urllib.error
 import urllib.request
 import uuid
+import ssl
 
 parser=argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--url',default='http://127.0.0.1:8085')
+parser.add_argument('--url',default='https://localhost:8443')
 parser.add_argument('--output',default='smoke-result.json')
+parser.add_argument('--ca',default='tls/ca.crt')
 args=parser.parse_args()
+ssl_context=ssl.create_default_context(cafile=args.ca)
+
 admin_email=os.environ.get('TEST_ADMIN_EMAIL')
 admin_password=os.environ.get('TEST_ADMIN_PASSWORD')
 if not admin_email or not admin_password:
@@ -20,11 +24,11 @@ if not admin_email or not admin_password:
 checks=[]
 def api(method,path,body=None,token='',expected=200):
     payload=None if body is None else json.dumps(body).encode()
-    headers={'Content-Type':'application/json'}
+    headers={'Content-Type':'application/json','X-TechBuild-CSRF':'1'}
     if token:headers['Authorization']='Bearer '+token
     request=urllib.request.Request(args.url+'/api'+path,payload,headers,method=method)
     try:
-        with urllib.request.urlopen(request,timeout=30) as response:
+        with urllib.request.urlopen(request,timeout=30,context=ssl_context) as response:
             status=response.status;content=response.read();ct=response.headers.get('Content-Type','')
     except urllib.error.HTTPError as e:
         status=e.code;content=e.read();ct=e.headers.get('Content-Type','')
@@ -32,7 +36,7 @@ def api(method,path,body=None,token='',expected=200):
     checks.append({'method':method,'path':path,'status':status})
     return json.loads(content) if 'json' in ct else content
 
-consent={'personalDataConsent':True,'consentVersion':'2026-12-03.1','privacyVersion':'2026-12-03.1'}
+consent={'personalDataConsent':True,'consentVersion':'2026-12-17.1','privacyVersion':'2026-12-17.1'}
 stamp=uuid.uuid4().hex
 api('POST','/auth/register',{'email':f'no-consent-{stamp}@example.invalid','password':uuid.uuid4().hex,'name':'Без согласия'},expected=400)
 admin=api('POST','/auth/login',{'email':admin_email,'password':admin_password})['token']
@@ -72,9 +76,9 @@ try:
     api('PUT','/cart',{'productId':id,'quantity':1},token)
     api('PUT','/cart',{'productId':id,'quantity':1},other)
     def race(t):
-        request=urllib.request.Request(args.url+'/api/orders',json.dumps(dict(body,requestId=uuid.uuid4().hex)).encode(),{'Content-Type':'application/json','Authorization':'Bearer '+t},method='POST')
+        request=urllib.request.Request(args.url+'/api/orders',json.dumps(dict(body,requestId=uuid.uuid4().hex)).encode(),{'Content-Type':'application/json','X-TechBuild-CSRF':'1','Authorization':'Bearer '+t},method='POST')
         try:
-            with urllib.request.urlopen(request,timeout=30) as r:return r.status,json.loads(r.read()),t
+            with urllib.request.urlopen(request,timeout=30,context=ssl_context) as r:return r.status,json.loads(r.read()),t
         except urllib.error.HTTPError as e:return e.code,json.loads(e.read()),t
     with concurrent.futures.ThreadPoolExecutor(2) as pool:results=list(pool.map(race,[token,other]))
     assert sorted(r[0] for r in results)==[201,409],results
